@@ -2,8 +2,8 @@
   "version": 1,
   "meta": {
     "lastChecked": "Dec 11, 2026",
-    "siteUpdated": "Dec 11, 2026 at 9:43 a.m. EST",
-    "siteUpdatedShort": "9:43 a.m. EST",
+    "siteUpdated": "Dec 11, 2026 at 4:22 p.m. EST",
+    "siteUpdatedShort": "4:22 p.m. EST",
     "source": "Extracted from the embedded snapshot in index.html, Dec 11, 2026. deals.json is now the live source of truth for deals; index.html keeps an embedded copy only as a fallback if this file cannot be fetched."
   },
   "deals": [
@@ -116,84 +116,6 @@
       "shift": ""
     },
     {
-      "dest": "Lisbon",
-      "sub": "Portugal",
-      "region": "Europe",
-      "type": "flight",
-      "price": "$445",
-      "priceNum": 445,
-      "priceSub": "roundtrip · CAD",
-      "route": [
-        "YYZ",
-        "KEF",
-        "LIS"
-      ],
-      "routeNote": "Icelandair · 1 stop in Reykjavík",
-      "nonstop": false,
-      "dates": "Jan–Apr 2027",
-      "found": "Nov 19, 2026",
-      "foundSort": 20261119,
-      "status": "Older — check first",
-      "statusCls": "older",
-      "why": "Under the ~$450 Europe bar. The source puts this Icelandair sale about 40–45% below typical best prices, and Lisbon was still listed as available in its update.",
-      "source": "https://yyzdeals.com/toronto-to-switzerland-sweden-norway-460-to-575-roundtrip",
-      "lat": 38.72633,
-      "lng": -9.14951,
-      "shift": "shift-l"
-    },
-    {
-      "dest": "Prague",
-      "sub": "Czechia",
-      "region": "Europe",
-      "type": "flight",
-      "price": "$458",
-      "priceNum": 458,
-      "priceSub": "roundtrip · CAD",
-      "route": [
-        "YYZ",
-        "KEF",
-        "PRG"
-      ],
-      "routeNote": "Icelandair · 1 stop in Reykjavík",
-      "nonstop": false,
-      "dates": "Jan–Apr 2027",
-      "found": "Nov 19, 2026",
-      "foundSort": 20261119,
-      "status": "Older — may be gone",
-      "statusCls": "older",
-      "why": "Near the Europe bar in the same 40–45%-below-typical Icelandair sale, but Prague was not named among the cities still available in the update.",
-      "source": "https://yyzdeals.com/toronto-to-switzerland-sweden-norway-460-to-575-roundtrip",
-      "lat": 50.07914,
-      "lng": 14.43299,
-      "shift": ""
-    },
-    {
-      "dest": "Zurich",
-      "sub": "Switzerland",
-      "region": "Europe",
-      "type": "flight",
-      "price": "$460",
-      "priceNum": 460,
-      "priceSub": "roundtrip · CAD",
-      "route": [
-        "YYZ",
-        "KEF",
-        "ZRH"
-      ],
-      "routeNote": "Icelandair · 1 stop in Reykjavík",
-      "nonstop": false,
-      "dates": "Jan–Apr 2027",
-      "found": "Nov 19, 2026",
-      "foundSort": 20261119,
-      "status": "Older — check first",
-      "statusCls": "older",
-      "why": "Zurich at $460 roundtrip is the kind of number that rarely shows up from Toronto, and it was still listed as available in the source update.",
-      "source": "https://yyzdeals.com/toronto-to-switzerland-sweden-norway-460-to-575-roundtrip",
-      "lat": 47.37918,
-      "lng": 8.54236,
-      "shift": ""
-    },
-    {
       "dest": "Stockholm",
       "sub": "Sweden",
       "region": "Europe",
@@ -243,31 +165,6 @@
       "lat": 38.72633,
       "lng": -9.14951,
       "shift": "shift-r"
-    },
-    {
-      "dest": "Cardiff",
-      "sub": "Wales, United Kingdom",
-      "region": "Europe",
-      "type": "flight",
-      "price": "$570",
-      "priceNum": 570,
-      "priceSub": "roundtrip · CAD",
-      "route": [
-        "YYZ",
-        "CWL"
-      ],
-      "routeNote": "WestJet · nonstop",
-      "nonstop": true,
-      "dates": "May–Jun 2027",
-      "found": "Nov 23, 2026",
-      "foundSort": 20261123,
-      "status": "Check dates",
-      "statusCls": "",
-      "why": "About 55% cheaper than the typical best price on this route, nonstop both ways, with carry-on included in WestJet's cheapest Europe fares.",
-      "source": "https://yyzdeals.com/toronto-to-cardiff-wales-680-roundtrip",
-      "lat": 51.48127,
-      "lng": -3.18072,
-      "shift": ""
     },
     {
       "dest": "Bermuda",
@@ -533,33 +430,6 @@
       "lat": 25.0791,
       "lng": -77.3417,
       "shift": "shift-l"
-    },
-    {
-      "dest": "Puerto Vallarta",
-      "sub": "Banderas Bay, Jalisco",
-      "region": "Mexico",
-      "type": "flight",
-      "heat": 2,
-      "price": "$367",
-      "priceNum": 367,
-      "priceSub": "roundtrip · CAD",
-      "route": [
-        "YYZ",
-        "PVR"
-      ],
-      "routeNote": "Flair · nonstop · bags extra",
-      "nonstop": true,
-      "dates": "Dec 2026 · several dates",
-      "found": "Nov 10, 2026",
-      "foundSort": 20261110,
-      "status": "December dates — check fast",
-      "statusCls": "older",
-      "why": "Near the ~$350 Mexico bar, nonstop both ways, with December examples like Dec 6–13 and Dec 13–22. The catch is Flair: only a small personal item is included, so carry-on and checked bags are extra — add those before comparing.",
-      "source": "https://travel.paarunga.com/travel-deals/toronto-puerto-vallarta-367-roundtrip-flair/",
-      "sourceName": "Travel With Paarunga",
-      "lat": 20.60956,
-      "lng": -105.23466,
-      "shift": ""
     }
   ],
   "heat": [
@@ -598,44 +468,6 @@
         "LX Factory and riverside paths — room to run, snacks nearby"
       ],
       "note": "Lisbon is built on steep hills with slippery cobbles — comfy shoes matter, and a carrier beats a stroller in Alfama."
-    },
-    "Prague": {
-      "vibe": "A fairytale old town of spires, bridges and cobbled lanes, with beer halls and cafés tucked into every side street. Compact enough to walk almost everywhere.",
-      "food": [
-        "Svíčková — beef in creamy root-vegetable sauce with dumplings",
-        "Trdelník — chimney cake rolled in sugar, sold on every corner",
-        "Czech beer — pilsner in a proper beer hall costs less than a Toronto coffee"
-      ],
-      "fun": [
-        "Charles Bridge at sunrise — statues, river mist, almost no crowds",
-        "Prague Castle and St. Vitus Cathedral — the city's crown jewel",
-        "Astronomical Clock — the hourly show in the Old Town Square"
-      ],
-      "kids": [
-        "Prague Zoo — regularly ranked among the world's best, with a chairlift",
-        "Toy Museum and Lego Museum — small, central, rainy-day gold",
-        "Petřín Hill funicular and mirror maze — a mini Eiffel Tower on top"
-      ],
-      "note": "January–April is cold and can be grey; the upside is thinner crowds and cheaper hotels. Book castle tickets ahead on weekends."
-    },
-    "Zurich": {
-      "vibe": "Clean, calm and quietly beautiful — a lakefront old town with church spires, swimming spots and mountains on the horizon. Expensive, but the flight deal softens that.",
-      "food": [
-        "Zürcher Geschnetzeltes — sliced veal in cream sauce with rösti",
-        "Fondue and raclette — melted cheese is a food group here",
-        "Sprüngli Luxemburgerli — tiny macarons from the famous Bahnhofstrasse shop"
-      ],
-      "fun": [
-        "Lake Zurich boat ride — the easiest scenic hour in the city",
-        "Altstadt lanes — Grossmünster towers and Lindenhof viewpoint",
-        "Day trip to Lucerne or Rhine Falls — both about an hour away"
-      ],
-      "kids": [
-        "Swiss National Museum — hands-on exhibits by the main station",
-        "Lake swimming areas (Badis) — in warmer months, very local",
-        "Uetliberg train — a little mountain railway to a panorama over the city"
-      ],
-      "note": "Switzerland is pricey once you land — budget more for food and trains, or self-cater from Coop/Migros supermarkets."
     },
     "Stockholm": {
       "vibe": "A capital spread across islands — waterfront promenades, colourful Gamla Stan lanes and design shops everywhere. Crisp air, cinnamon buns, fika breaks.",
@@ -865,25 +697,6 @@
       ],
       "note": "The $454 example was Dec 5–12, 2026; the source says February and April dates were nearly as low, so check those first. Nassau is pricey once you land — resort food and taxis add up — and traffic drives on the left."
     },
-    "Puerto Vallarta": {
-      "vibe": "A real Mexican city wrapped around Banderas Bay — a cobbled old town and church tower, a sculpture-lined Malecón, jungle hills behind and sunset over the Pacific every night.",
-      "food": [
-        "Tacos al pastor — carved off the spit at Zona Romántica stands, salsa on the side",
-        "Mariscos — aguachile, ceviche and pescado zarandeado (grilled split fish) by the beach",
-        "Birria and pozole — Jalisco comfort food when you want a break from seafood"
-      ],
-      "fun": [
-        "The Malecón at sunset — sculptures, street performers and the Los Muertos pier sail",
-        "Playa Los Muertos — the main city beach, palapa restaurants and people-watching",
-        "Boat day to Yelapa or the Islas Marietas — waterfalls, or the famous hidden beach (permits are limited)"
-      ],
-      "kids": [
-        "Los Muertos in the morning — calmer water before the afternoon breeze",
-        "Aquaventuras Park — water slides and a lazy river north of the airport",
-        "Malecón sculptures and ice cream — an easy evening wander with little legs"
-      ],
-      "note": "This is Flair, so only a small personal item is included — carry-on and checked bags cost extra and can change the math fast, especially with baby gear. The examples are December 2026 dates (Dec 6–13, 6–17, 6–19, 6–20 and 13–22), so check availability before planning around them."
-    },
     "Cancun": {
       "vibe": "White-sand beaches, turquoise water and a buzzing hotel zone — plus Maya ruins and cenotes a short day trip away. Easy, warm, built for a winter escape.",
       "food": [
@@ -948,18 +761,6 @@
       "hero": "Alfama rooftops over the Tagus",
       "food": "Pastéis de nata, still warm",
       "fun": "Belém Tower on the river"
-    },
-    "Prague": {
-      "slug": "prague",
-      "hero": "Charles Bridge and Prague Castle",
-      "food": "Trdelník from a street stall",
-      "fun": "Astronomical Clock, Old Town"
-    },
-    "Zurich": {
-      "slug": "zurich",
-      "hero": "Zurich old town and the Limmat",
-      "food": "Fondue night",
-      "fun": "A lake-boat day in Switzerland"
     },
     "Stockholm": {
       "slug": "stockholm",
@@ -1032,12 +833,6 @@
       "hero": "Cable Beach, Nassau",
       "food": "Conch fritters with dipping sauce",
       "fun": "Queen's Staircase, Nassau"
-    },
-    "Puerto Vallarta": {
-      "slug": "puertovallarta",
-      "hero": "Los Muertos pier at sunset",
-      "food": "Al pastor carved off the spit",
-      "fun": "Playa Los Muertos, Zona Romántica"
     }
   },
   "spots": {
@@ -1089,106 +884,6 @@
         38.71216,
         -9.13048,
         "Alfama rooftops and the river below, best at sunset as tram 28 rattles past."
-      ]
-    ],
-    "Prague": [
-      [
-        "Charles Bridge",
-        "sight",
-        "Old Town",
-        50.08649,
-        14.41123,
-        "Statue-lined bridge over the Vltava — go at sunrise for mist and almost no crowds."
-      ],
-      [
-        "Prague Castle",
-        "sight",
-        "Hradčany",
-        50.09108,
-        14.40163,
-        "The city's crown jewel: palace courtyards and St. Vitus Cathedral above the river."
-      ],
-      [
-        "Astronomical Clock",
-        "sight",
-        "Old Town Square",
-        50.08704,
-        14.42067,
-        "The hourly show on the Old Town Hall — arrive a few minutes early for a spot."
-      ],
-      [
-        "Prague Zoo",
-        "kids",
-        "Troja",
-        50.11775,
-        14.40637,
-        "Regularly ranked among the world's best zoos, with a chairlift up the hill."
-      ],
-      [
-        "Petřín Tower",
-        "nature",
-        "Petřín Hill",
-        50.08352,
-        14.39508,
-        "A mini Eiffel Tower — ride the funicular up, then try the mirror maze."
-      ],
-      [
-        "Lokál Dlouhááá",
-        "food",
-        "Old Town",
-        50.09066,
-        14.42577,
-        "A proper Czech beer hall: fresh pilsner and classics like svíčková with dumplings."
-      ]
-    ],
-    "Zurich": [
-      [
-        "Grossmünster",
-        "sight",
-        "Altstadt",
-        47.37007,
-        8.54405,
-        "The twin-towered church that anchors the old town skyline along the Limmat."
-      ],
-      [
-        "Lindenhof",
-        "sight",
-        "Altstadt",
-        47.37302,
-        8.54089,
-        "A quiet hilltop square with the classic view over rooftops and the river."
-      ],
-      [
-        "Bürkliplatz",
-        "nature",
-        "Lake Zurich",
-        47.36719,
-        8.54081,
-        "Where lake boats leave — the easiest scenic hour in the city starts here."
-      ],
-      [
-        "Swiss National Museum",
-        "kids",
-        "By the main station",
-        47.37906,
-        8.54035,
-        "Hands-on Swiss history in a castle-like building, great on a cold day."
-      ],
-      [
-        "Uetliberg",
-        "nature",
-        "Above the city",
-        47.35137,
-        8.49024,
-        "A little mountain railway to a panorama over Zurich, the lake and the Alps."
-      ],
-      [
-        "Confiserie Sprüngli",
-        "food",
-        "Paradeplatz",
-        47.36943,
-        8.53922,
-        "Tiny Luxemburgerli macarons from the famous Bahnhofstrasse chocolate shop."
       ]
     ],
     "Stockholm": [
@@ -1791,56 +1486,6 @@
         "A small wildlife centre famous for its marching flamingos — an easy hour with little kids."
       ]
     ],
-    "Puerto Vallarta": [
-      [
-        "Malecón",
-        "sight",
-        "Centro",
-        20.60884,
-        -105.23486,
-        "The seaside promenade: sculptures, street performers and sunset over Banderas Bay. Start here and wander south."
-      ],
-      [
-        "Our Lady of Guadalupe Church",
-        "sight",
-        "Centro",
-        20.61084,
-        -105.23343,
-        "Puerto Vallarta's crown-topped parish church, a block off the Malecón — the old town's landmark."
-      ],
-      [
-        "Mirador Cerro de la Cruz",
-        "nature",
-        "Centro",
-        20.61044,
-        -105.23185,
-        "A short, steep climb to the cross above town for the full bay-and-rooftops view. Go early or at sunset."
-      ],
-      [
-        "Tacos El Moreno",
-        "food",
-        "Zona Romántica",
-        20.60436,
-        -105.23503,
-        "A beloved taco stand in the Romantic Zone — al pastor off the spit, salsa on the side."
-      ],
-      [
-        "Playa Los Muertos",
-        "beach",
-        "Zona Romántica",
-        20.59791,
-        -105.23953,
-        "The city's main swimming beach, lined with palapa restaurants — the sail-shaped pier is at its north end."
-      ],
-      [
-        "Aquaventuras Park",
-        "kids",
-        "Nuevo Vallarta",
-        20.70275,
-        -105.271,
-        "Water slides and a lazy river north of the airport — the big-kid day out if the beach isn't enough."
-      ]
-    ],
     "Cancun": [
       [
         "Playa Pescador",
@@ -1965,154 +1610,6 @@
   ],
   "yyzT1Note": "Terminal 1 splits into sealed domestic, international and U.S. zones, so only the lounges above are in play for this departure.",
   "flightInfo": {
-    "lisbon-445": {
-      "airports": [
-        [
-          "LIS",
-          "Lisbon Airport (LIS)",
-          "Humberto Delgado · north Lisbon",
-          38.77417,
-          -9.13417,
-          "About 5.5 km north of central Lisbon in a straight line — the Oceanário side of town is closest. This is where you land; the lounges below are for flying home."
-        ]
-      ],
-      "out": {
-        "head": "Leaving Toronto · YYZ Terminal 3",
-        "sub": "Icelandair to Reykjavík, then Lisbon",
-        "lounges": [
-          [
-            "Plaza Premium Lounge — near Gate C32",
-            "International departures. Priority Pass / DragonPass / paid entry."
-          ],
-          [
-            "Air France–KLM Crown Lounge — near Gate C33",
-            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
-          ]
-        ],
-        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
-      },
-      "back": {
-        "head": "Coming home · Lisbon LIS, Terminal 1",
-        "sub": "Icelandair to Reykjavík, then YYZ — Schengen departures",
-        "lounges": [
-          [
-            "ANA Lounge",
-            "Schengen side, above the Praça Lisboa shopping area near Gate 22. Priority Pass / DragonPass / paid entry."
-          ],
-          [
-            "TAP Premium Lounge Tejo",
-            "Schengen side. TAP and Star Alliance business class and status, or paid entry bought through TAP."
-          ]
-        ],
-        "note": "Your first flight home is to Reykjavík, inside Schengen, so stay on the Schengen side — don't cross passport control for the non-Schengen lounge."
-      },
-      "sources": [
-        [
-          "Lisbon lounges",
-          "https://thebettertrip.app/lisbon/airport/lounges/"
-        ]
-      ]
-    },
-    "prague-458": {
-      "airports": [
-        [
-          "PRG",
-          "Prague Airport (PRG)",
-          "Václav Havel · west of the city",
-          50.10714,
-          14.26668,
-          "About 12 km west-northwest of the Old Town in a straight line, well past Prague Castle. This is where you land; the lounges below are for flying home."
-        ]
-      ],
-      "out": {
-        "head": "Leaving Toronto · YYZ Terminal 3",
-        "sub": "Icelandair to Reykjavík, then Prague",
-        "lounges": [
-          [
-            "Plaza Premium Lounge — near Gate C32",
-            "International departures. Priority Pass / DragonPass / paid entry."
-          ],
-          [
-            "Air France–KLM Crown Lounge — near Gate C33",
-            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
-          ]
-        ],
-        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
-      },
-      "back": {
-        "head": "Coming home · Prague PRG, Terminal 2",
-        "sub": "Icelandair to Reykjavík, then YYZ — Schengen departures",
-        "lounges": [
-          [
-            "ERSTE Premier Lounge (Terminal 2)",
-            "Pier D, after security. Priority Pass / LoungeKey / DragonPass, partner business class, or paid entry."
-          ],
-          [
-            "VISA Lounge",
-            "Terminal 2 public area, with its own security lane. Paid entry or eligible Visa cards — Priority Pass isn't accepted."
-          ]
-        ],
-        "note": "Prague splits by border: Terminal 2 is Schengen (your Reykjavík flight), Terminal 1 is non-Schengen. The Terminal 1 lounge isn't reachable for this trip home."
-      },
-      "sources": [
-        [
-          "Prague lounges",
-          "https://www.airportsdata.net/airport-PRG-services/"
-        ]
-      ]
-    },
-    "zurich-460": {
-      "airports": [
-        [
-          "ZRH",
-          "Zurich Airport (ZRH)",
-          "Kloten · north of the city",
-          47.45274,
-          8.56522,
-          "About 8.5 km north of central Zurich in a straight line. This is where you land; the lounges below are for flying home."
-        ]
-      ],
-      "out": {
-        "head": "Leaving Toronto · YYZ Terminal 3",
-        "sub": "Icelandair to Reykjavík, then Zurich",
-        "lounges": [
-          [
-            "Plaza Premium Lounge — near Gate C32",
-            "International departures. Priority Pass / DragonPass / paid entry."
-          ],
-          [
-            "Air France–KLM Crown Lounge — near Gate C33",
-            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
-          ]
-        ],
-        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
-      },
-      "back": {
-        "head": "Coming home · Zurich ZRH, Schengen gates",
-        "sub": "Icelandair to Reykjavík, then YYZ — Gates A/B side",
-        "lounges": [
-          [
-            "Aspire Lounge (Airside Center)",
-            "Third floor of the Airside Center, Schengen side. Priority Pass / DragonPass / paid entry, any airline."
-          ],
-          [
-            "marhaba Lounge (Airside Center)",
-            "Second floor of the Airside Center, Schengen side. Priority Pass / paid entry."
-          ],
-          [
-            "SWISS Business Lounge A",
-            "Schengen side. SWISS and Star Alliance business class or Star Alliance Gold."
-          ]
-        ],
-        "note": "Zurich sorts lounges by passport zone, not terminal. Your Reykjavík flight leaves from the Schengen side, so the Dock E long-haul lounges aren't the ones to plan around."
-      },
-      "sources": [
-        [
-          "Zurich lounges",
-          "https://layoverindex.com/zrh/lounges/"
-        ]
-      ]
-    },
     "stockholm-461": {
       "airports": [
         [
@@ -2210,50 +1707,6 @@
         [
           "Lisbon lounges",
           "https://thebettertrip.app/lisbon/airport/lounges/"
-        ]
-      ]
-    },
-    "cardiff-570": {
-      "airports": [
-        [
-          "CWL",
-          "Cardiff Airport (CWL)",
-          "Rhoose · southwest of Cardiff",
-          51.39917,
-          -3.33967,
-          "About 14 km southwest of Cardiff Castle in a straight line, out by Rhoose and Barry — farther from the Bay spots than it looks. This is where you land; the lounge below is for flying home."
-        ]
-      ],
-      "out": {
-        "head": "Leaving Toronto · YYZ Terminal 3",
-        "sub": "WestJet nonstop to Cardiff",
-        "lounges": [
-          [
-            "Plaza Premium Lounge — near Gate C32",
-            "International departures. Priority Pass / DragonPass / paid entry."
-          ],
-          [
-            "Air France–KLM Crown Lounge — near Gate C33",
-            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
-          ]
-        ],
-        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
-      },
-      "back": {
-        "head": "Coming home · Cardiff CWL",
-        "sub": "WestJet nonstop to YYZ",
-        "lounges": [
-          [
-            "51° Executive Lounge",
-            "The airport's only lounge: airside after duty-free, opposite WHSmith. Pre-book or pay for entry; DragonPass when space allows. Priority Pass doesn't open it — members get a dining credit at Y Castell restaurant instead."
-          ]
-        ],
-        "note": "Hours are seasonal and it closes at 6 p.m., so check it against your departure time before counting on it."
-      },
-      "sources": [
-        [
-          "Cardiff lounge",
-          "https://www.airportsdata.net/airport-CWL-services/"
         ]
       ]
     },
@@ -2537,50 +1990,6 @@
         ]
       ]
     },
-    "puerto-vallarta-367": {
-      "airports": [
-        [
-          "PVR",
-          "Puerto Vallarta Airport (PVR)",
-          "Gustavo Díaz Ordaz Intl · north of Centro",
-          20.67705,
-          -105.25007,
-          "About 7.5 km north of Centro and 8.7 km from Playa Los Muertos in a straight line, on the way to the hotel zone and Nuevo Vallarta. This is where you land; the lounge below is for flying home."
-        ]
-      ],
-      "out": {
-        "head": "Leaving Toronto · YYZ Terminal 3",
-        "sub": "Flair nonstop to Puerto Vallarta",
-        "lounges": [
-          [
-            "Plaza Premium Lounge — near Gate C32",
-            "International departures. Priority Pass / DragonPass / paid entry."
-          ],
-          [
-            "Air France–KLM Crown Lounge — near Gate C33",
-            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
-          ]
-        ],
-        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
-      },
-      "back": {
-        "head": "Coming home · Puerto Vallarta PVR, international departures",
-        "sub": "Flair nonstop to YYZ",
-        "lounges": [
-          [
-            "VIP Lounge Puerto Vallarta International",
-            "Upper level of international departures, between Gates 10 and 12, after security and passport control. Priority Pass / LoungeKey / Diners Club, or a paid pass (listed around US$36 in November 2026); 3-hour maximum stay, hours roughly 10:00 a.m.–7:30 p.m. and vary by day."
-          ]
-        ],
-        "note": "PVR also has a domestic-side VIP Lounge in Concourse A and an arrivals lounge after immigration — neither is the one for your flight home. Head for the international-departures lounge by Gates 10–12, and check its hours against your departure."
-      },
-      "sources": [
-        [
-          "Puerto Vallarta lounges",
-          "https://flypvrairport.com/puerto-vallarta-airport-vip-lounges-access-and-price/"
-        ]
-      ]
-    },
     "cardiff-199": {
       "airports": [
         [
@@ -2827,38 +2236,6 @@
         1100
       ]
     ],
-    "Prague": [
-      [
-        "Old Town",
-        "Old Town",
-        50.0875,
-        14.4205,
-        800
-      ],
-      [
-        "Prague Castle & Malá Strana",
-        "Castle side",
-        50.089,
-        14.403,
-        900
-      ]
-    ],
-    "Zurich": [
-      [
-        "Altstadt — old town & downtown",
-        "Old town",
-        47.3715,
-        8.5425,
-        900
-      ],
-      [
-        "Lakefront & Bürkliplatz",
-        "Lakefront",
-        47.366,
-        8.5395,
-        850
-      ]
-    ],
     "Stockholm": [
       [
         "Gamla Stan & downtown",
@@ -3059,29 +2436,6 @@
         25.083,
         -77.322,
         1400
-      ]
-    ],
-    "Puerto Vallarta": [
-      [
-        "Centro & the Malecón",
-        "Centro",
-        20.609,
-        -105.2335,
-        1100
-      ],
-      [
-        "Zona Romántica & Los Muertos",
-        "Zona Romántica",
-        20.601,
-        -105.2375,
-        1200
-      ],
-      [
-        "Marina & hotel zone",
-        "Hotel zone",
-        20.652,
-        -105.237,
-        2000
       ]
     ]
   },
