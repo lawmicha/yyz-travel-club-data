@@ -1,0 +1,3040 @@
+{
+  "version": 1,
+  "meta": {
+    "lastChecked": "Dec 10, 2026",
+    "siteUpdated": "Dec 10, 2026 at 11:32 p.m. EST",
+    "siteUpdatedShort": "11:32 p.m. EST",
+    "source": "Extracted from the embedded snapshot in index.html, Dec 11, 2026. deals.json is now the live source of truth for deals; index.html keeps an embedded copy only as a fallback if this file cannot be fetched."
+  },
+  "deals": [
+    {
+      "dest": "Lisbon",
+      "sub": "Portugal",
+      "region": "Europe",
+      "type": "flight",
+      "price": "$445",
+      "priceNum": 445,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "KEF",
+        "LIS"
+      ],
+      "routeNote": "Icelandair · 1 stop in Reykjavík",
+      "nonstop": false,
+      "dates": "Jan–Apr 2027",
+      "found": "Nov 19, 2026",
+      "foundSort": 20261119,
+      "status": "Older — check first",
+      "statusCls": "older",
+      "why": "Under the ~$450 Europe bar. The source puts this Icelandair sale about 40–45% below typical best prices, and Lisbon was still listed as available in its update.",
+      "source": "https://yyzdeals.com/toronto-to-switzerland-sweden-norway-460-to-575-roundtrip",
+      "lat": 38.72633,
+      "lng": -9.14951,
+      "shift": "shift-l"
+    },
+    {
+      "dest": "Prague",
+      "sub": "Czechia",
+      "region": "Europe",
+      "type": "flight",
+      "price": "$458",
+      "priceNum": 458,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "KEF",
+        "PRG"
+      ],
+      "routeNote": "Icelandair · 1 stop in Reykjavík",
+      "nonstop": false,
+      "dates": "Jan–Apr 2027",
+      "found": "Nov 19, 2026",
+      "foundSort": 20261119,
+      "status": "Older — may be gone",
+      "statusCls": "older",
+      "why": "Near the Europe bar in the same 40–45%-below-typical Icelandair sale, but Prague was not named among the cities still available in the update.",
+      "source": "https://yyzdeals.com/toronto-to-switzerland-sweden-norway-460-to-575-roundtrip",
+      "lat": 50.07914,
+      "lng": 14.43299,
+      "shift": ""
+    },
+    {
+      "dest": "Zurich",
+      "sub": "Switzerland",
+      "region": "Europe",
+      "type": "flight",
+      "price": "$460",
+      "priceNum": 460,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "KEF",
+        "ZRH"
+      ],
+      "routeNote": "Icelandair · 1 stop in Reykjavík",
+      "nonstop": false,
+      "dates": "Jan–Apr 2027",
+      "found": "Nov 19, 2026",
+      "foundSort": 20261119,
+      "status": "Older — check first",
+      "statusCls": "older",
+      "why": "Zurich at $460 roundtrip is the kind of number that rarely shows up from Toronto, and it was still listed as available in the source update.",
+      "source": "https://yyzdeals.com/toronto-to-switzerland-sweden-norway-460-to-575-roundtrip",
+      "lat": 47.37918,
+      "lng": 8.54236,
+      "shift": ""
+    },
+    {
+      "dest": "Stockholm",
+      "sub": "Sweden",
+      "region": "Europe",
+      "type": "flight",
+      "price": "$461",
+      "priceNum": 461,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "KEF",
+        "ARN"
+      ],
+      "routeNote": "Icelandair · 1 stop in Reykjavík",
+      "nonstop": false,
+      "dates": "Jan–Apr 2027",
+      "found": "Nov 19, 2026",
+      "foundSort": 20261119,
+      "status": "Older — check first",
+      "statusCls": "older",
+      "why": "Scandinavia for $461 roundtrip, still listed as available in the source update. One stop in Reykjavík each way.",
+      "source": "https://yyzdeals.com/toronto-to-switzerland-sweden-norway-460-to-575-roundtrip",
+      "lat": 59.33257,
+      "lng": 18.06683,
+      "shift": ""
+    },
+    {
+      "dest": "Lisbon",
+      "sub": "Portugal",
+      "region": "Europe",
+      "type": "flight",
+      "price": "$551–599",
+      "priceNum": 551,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "LIS"
+      ],
+      "routeNote": "TAP Portugal · nonstop",
+      "nonstop": true,
+      "dates": "Jan–May 2027",
+      "found": "Dec 6, 2026",
+      "foundSort": 20261206,
+      "status": "Still listed Dec 10",
+      "statusCls": "fresh",
+      "why": "The freshest deal here. The Dec 6 post's update says Toronto to Lisbon is still cheap even though the other Portugal destinations are not — and this one is nonstop.",
+      "source": "https://yyzdeals.com/toronto-to-faro-portugal-584-roundtrip",
+      "lat": 38.72633,
+      "lng": -9.14951,
+      "shift": "shift-r"
+    },
+    {
+      "dest": "Cardiff",
+      "sub": "Wales, United Kingdom",
+      "region": "Europe",
+      "type": "flight",
+      "price": "$570",
+      "priceNum": 570,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "CWL"
+      ],
+      "routeNote": "WestJet · nonstop",
+      "nonstop": true,
+      "dates": "May–Jun 2027",
+      "found": "Nov 23, 2026",
+      "foundSort": 20261123,
+      "status": "Check dates",
+      "statusCls": "",
+      "why": "About 55% cheaper than the typical best price on this route, nonstop both ways, with carry-on included in WestJet's cheapest Europe fares.",
+      "source": "https://yyzdeals.com/toronto-to-cardiff-wales-680-roundtrip",
+      "lat": 51.48127,
+      "lng": -3.18072,
+      "shift": ""
+    },
+    {
+      "dest": "Bermuda",
+      "sub": "Hamilton",
+      "region": "Caribbean",
+      "type": "flight",
+      "price": "$374",
+      "priceNum": 374,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "BDA"
+      ],
+      "routeNote": "BermudAir · nonstop",
+      "nonstop": true,
+      "dates": "Mar–Apr 2027",
+      "found": "Nov 18, 2026",
+      "foundSort": 20261118,
+      "status": "Older — check first",
+      "statusCls": "older",
+      "why": "About 30–35% cheaper than the typical best price on the route, nonstop, carry-on included. The source notes Air Canada's cheapest on the same route was $620.",
+      "source": "https://yyzdeals.com/toronto-to-bermuda-374-roundtrip",
+      "lat": 32.29362,
+      "lng": -64.78414,
+      "shift": ""
+    },
+    {
+      "dest": "Montego Bay",
+      "sub": "Jamaica",
+      "region": "Caribbean",
+      "type": "flight",
+      "price": "$343–483",
+      "priceNum": 343,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "MBJ"
+      ],
+      "routeNote": "Flair · nonstop",
+      "nonstop": true,
+      "dates": "Jan–Feb 2027",
+      "found": "Nov 4, 2026",
+      "foundSort": 20261104,
+      "status": "Older — read the catch",
+      "statusCls": "older",
+      "why": "$343 is base fare only; $483 with a carry-on is the realistic price, still about 30% below typical. Flair can drop routes without warning, so this one carries real risk.",
+      "source": "https://yyzdeals.com/toronto-to-montego-bay-jamaica-483-roundtrip",
+      "lat": 18.49736,
+      "lng": -77.91629,
+      "shift": ""
+    },
+    {
+      "dest": "Manta",
+      "sub": "Ecuador",
+      "region": "South America",
+      "type": "flight",
+      "price": "$589–655",
+      "priceNum": 589,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "MEC"
+      ],
+      "routeNote": "COPA · 1 stop in Panama",
+      "nonstop": false,
+      "dates": "Feb–May 2027",
+      "found": "Nov 30, 2026",
+      "foundSort": 20261130,
+      "status": "Check dates",
+      "statusCls": "",
+      "why": "40–50% cheaper than the typical best price to Manta. The update found a couple of March/April dates at $589; various April dates were $655.",
+      "source": "https://yyzdeals.com/toronto-to-manta-ecuador-595-roundtrip",
+      "lat": -0.98109,
+      "lng": -80.69669,
+      "shift": ""
+    },
+    {
+      "dest": "Shanghai",
+      "sub": "China",
+      "region": "Asia",
+      "type": "flight",
+      "heat": 1,
+      "price": "US$1,065",
+      "priceNum": 1065,
+      "priceSub": "roundtrip · USD",
+      "route": [
+        "YYZ",
+        "PEK",
+        "PVG"
+      ],
+      "routeNote": "Air China + China Eastern · 1 stop out, nonstop back",
+      "nonstop": false,
+      "dates": "Jan 5–9, 2027 + more",
+      "found": "Dec 10, 2026",
+      "foundSort": 20261210,
+      "status": "Above the Asia bar",
+      "statusCls": "older",
+      "why": "👍 Decent for Asia, not a steal: US$1,065 is well above the ~$650 bar, but it's the cheapest Shanghai roundtrip checked Dec 10, a touch below the route's US$1,125 median. Axel-exclusive price, taxes included.",
+      "source": "https://helloaxel.com/en/flights/from-toronto-to-shanghai-pvg",
+      "sourceName": "Axel",
+      "lat": 31.25516,
+      "lng": 121.4747,
+      "shift": ""
+    },
+    {
+      "dest": "Tokyo",
+      "sub": "Japan",
+      "region": "Asia",
+      "type": "flight",
+      "heat": 1,
+      "price": "$1,195",
+      "priceNum": 1195,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "TYO"
+      ],
+      "routeNote": "Multiple airlines · stops vary",
+      "nonstop": false,
+      "dates": "Feb–Mar 2027",
+      "found": "Dec 8, 2026",
+      "foundSort": 20261208,
+      "status": "Above the Asia bar",
+      "statusCls": "older",
+      "why": "👍 Decent, not 🔥: $1,195 CAD is the cheapest Toronto–Tokyo roundtrip found in the last few days (Feb 8–Mar 2), against a $1,948 average — but a true good deal on this route is $885 or less.",
+      "source": "https://www.Cheapflights.ca/flights-to-Tokyo/Lester-B-Pearson-Intl/",
+      "sourceName": "Cheapflights",
+      "lat": 35.705195,
+      "lng": 139.7301831,
+      "shift": ""
+    },
+    {
+      "dest": "Puerto Plata",
+      "sub": "Senator Puerto Plata Hotel · Dominican Republic",
+      "region": "Caribbean",
+      "type": "resort",
+      "heat": 2,
+      "price": "$1,459",
+      "priceNum": 1459,
+      "priceSub": "per person · 7 nights all-inclusive · CAD",
+      "route": [
+        "YYZ",
+        "POP"
+      ],
+      "routeNote": "Air Canada Vacations package · flights + resort",
+      "nonstop": false,
+      "dates": "Departs Dec 14, 2026",
+      "found": "Dec 9, 2026",
+      "foundSort": 20261209,
+      "status": "Last minute — book by Dec 14",
+      "statusCls": "fresh",
+      "why": "🔥 Good for a last-minute all-inclusive: 4.5-star beachfront resort, 7 nights, taxes included, first checked bag free. The catch is timing — it departs Dec 14, so this is a drop-everything trip.",
+      "source": "https://www.boardingpasstravel.com/post/last-minute-vacation-deals-from-toronto-caribbean-mexico-and-hawaii-all-inclusive-from-1-459-cad",
+      "sourceName": "Boarding Pass Travel",
+      "lat": 19.83352,
+      "lng": -70.77047,
+      "shift": ""
+    },
+    {
+      "dest": "Riviera Maya",
+      "sub": "Bahia Principe Explore Coba · Mexico",
+      "region": "Mexico",
+      "type": "resort",
+      "heat": 1,
+      "price": "$1,580",
+      "priceNum": 1580,
+      "priceSub": "per person · 7 nights all-inclusive · CAD",
+      "route": [
+        "YYZ",
+        "CUN"
+      ],
+      "routeNote": "Air Transat package · flights + resort + transfers",
+      "nonstop": false,
+      "dates": "Jan 11–18, 2027",
+      "found": "Dec 10, 2026",
+      "foundSort": 20261210,
+      "status": "Taxes included in total",
+      "statusCls": "",
+      "why": "👍 Decent, honestly totalled: the $992 headline becomes $1,580 per person once the $588 departure taxes are added. That still covers return flights, 7 all-inclusive nights and transfers in mid-January.",
+      "source": "https://superalitravel.com/en/tour/all-inclusive-package-hotel-bahia-principe-explore-cancun-7-nights.html",
+      "sourceName": "SuperAli Travel",
+      "lat": 20.36342,
+      "lng": -87.33745,
+      "shift": ""
+    },
+    {
+      "dest": "Mediterranean cruise",
+      "sub": "Barcelona · Cannes · Rome · MSC Magnifica",
+      "region": "Europe",
+      "type": "cruise",
+      "heat": 2,
+      "price": "$1,999",
+      "priceNum": 1999,
+      "priceSub": "per person · flights + cruise + hotels",
+      "route": [
+        "YYZ",
+        "BCN"
+      ],
+      "routeNote": "Travelzoo package · cruise + Barcelona hotels",
+      "nonstop": false,
+      "dates": "Jan 12–21, 2027",
+      "found": "Nov 26, 2026",
+      "foundSort": 20261126,
+      "status": "Port fees extra",
+      "statusCls": "",
+      "why": "🔥 Good bundle: Toronto–Barcelona flights, a cruise to Cannes, Livorno (Florence/Pisa) and Rome, plus Barcelona hotel nights before and after the sailing. Travelzoo puts the value at $2,559; port fees and taxes of $189.28 are extra — confirm the exact night-by-night itinerary on the source.",
+      "source": "https://travel.paarunga.com/travel-deals/mediterranean-cruise-1999-toronto-flights-hotels-travelzoo/",
+      "sourceName": "Travel With Paarunga",
+      "lat": 41.38804,
+      "lng": 2.17001,
+      "shift": ""
+    },
+    {
+      "dest": "Western Caribbean cruise",
+      "sub": "Radiance of the Seas · Cozumel · Costa Maya · Grand Cayman",
+      "region": "Caribbean",
+      "type": "cruise",
+      "heat": 1,
+      "price": "$2,085",
+      "priceNum": 2085,
+      "priceSub": "per person · balcony · CAD incl. tax",
+      "route": [
+        "YYZ",
+        "TPA"
+      ],
+      "routeNote": "TripCentral package · roundtrip air from Toronto",
+      "nonstop": false,
+      "dates": "Jan 1–9, 2027",
+      "found": "Dec 10, 2026",
+      "foundSort": 20261210,
+      "status": "New Year sailing",
+      "statusCls": "",
+      "why": "👍 Decent, not a steal: 9 days with Toronto flights and a balcony cabin over New Year for $2,085 CAD including tax. That's a fair package price rather than a rare one — check what's included before booking.",
+      "source": "https://www.tripcentral.ca/promos_offers-of-the-week.html",
+      "sourceName": "TripCentral",
+      "lat": 20.49978,
+      "lng": -86.95449,
+      "shift": ""
+    },
+    {
+      "dest": "Nassau",
+      "sub": "Bahamas",
+      "region": "Caribbean",
+      "type": "flight",
+      "heat": 3,
+      "price": "$454",
+      "priceNum": 454,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "NAS"
+      ],
+      "routeNote": "Porter / Air Transat · nonstop · about 3.5 hours",
+      "nonstop": true,
+      "dates": "Dec 5–12, 2026 · Feb & Apr too",
+      "found": "Nov 25, 2026",
+      "foundSort": 20261125,
+      "status": "Feb & Apr dates nearly as low",
+      "statusCls": "fresh",
+      "why": "🔥🔥 Rare steal: $595 below typical for a 3.5-hour nonstop, and the source calls it one of the sharpest Caribbean prices in recent memory. The Dec 5–12 example is basically now, but February and April dates were nearly as low — that's the plannable version.",
+      "source": "https://www.outboundyyz.com/p/miami-from-402-11-more-deals-from-yyz",
+      "sourceName": "Outbound YYZ",
+      "lat": 25.0791,
+      "lng": -77.3417,
+      "shift": "shift-l"
+    },
+    {
+      "dest": "Puerto Vallarta",
+      "sub": "Banderas Bay, Jalisco",
+      "region": "Mexico",
+      "type": "flight",
+      "heat": 2,
+      "price": "$367",
+      "priceNum": 367,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "PVR"
+      ],
+      "routeNote": "Flair · nonstop · bags extra",
+      "nonstop": true,
+      "dates": "Dec 2026 · several dates",
+      "found": "Nov 10, 2026",
+      "foundSort": 20261110,
+      "status": "December dates — check fast",
+      "statusCls": "older",
+      "why": "Near the ~$350 Mexico bar, nonstop both ways, with December examples like Dec 6–13 and Dec 13–22. The catch is Flair: only a small personal item is included, so carry-on and checked bags are extra — add those before comparing.",
+      "source": "https://travel.paarunga.com/travel-deals/toronto-puerto-vallarta-367-roundtrip-flair/",
+      "sourceName": "Travel With Paarunga",
+      "lat": 20.60956,
+      "lng": -105.23466,
+      "shift": ""
+    },
+    {
+      "dest": "Catania",
+      "sub": "Sicily, Italy",
+      "region": "Europe",
+      "type": "flight",
+      "heat": 2,
+      "price": "$720",
+      "priceNum": 720,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "CTA"
+      ],
+      "routeNote": "Delta / KLM / Air France · 1 stop each way",
+      "nonstop": false,
+      "dates": "Dec 7–14, 2026",
+      "found": "Nov 25, 2026",
+      "foundSort": 20261125,
+      "status": "December dates — check fast",
+      "statusCls": "older",
+      "why": "Above the ~$450 Europe bar, but Sicily is a different route: the source puts $720 at 74% below the typical high for Toronto–Catania, with 1 stop each way and about 14.6 hours outbound. December dates in this snapshot.",
+      "source": "https://www.outboundyyz.com/p/miami-from-402-11-more-deals-from-yyz",
+      "sourceName": "Outbound YYZ",
+      "lat": 37.50242,
+      "lng": 15.08721,
+      "shift": "shift-r"
+    }
+  ],
+  "heat": [
+    3,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2
+  ],
+  "heatLabels": {
+    "0": "😐 Normal price",
+    "1": "👍 Decent",
+    "2": "🔥 Good deal",
+    "3": "🔥🔥 Rare steal"
+  },
+  "guides": {
+    "Lisbon": {
+      "vibe": "Sunny, hilly and easygoing — yellow trams, tiled streets, river views and café terraces everywhere. It feels like a big city that still moves at holiday pace.",
+      "food": [
+        "Pastéis de nata — warm custard tarts with cinnamon, best still warm from the oven",
+        "Grilled sardines and bacalhau — Lisbon's seafood staples, simple and salty",
+        "Time Out Market — one hall, many stalls, easy for a group that can't agree"
+      ],
+      "fun": [
+        "Tram 28 — the famous rattly ride through Alfama's narrow streets",
+        "Belém — Jerónimos Monastery, the tower and the original custard tart shop",
+        "Miradouros — hilltop viewpoints, especially Portas do Sol at sunset"
+      ],
+      "kids": [
+        "Oceanário — one of Europe's best aquariums, with a huge central tank",
+        "Tram rides and funiculars — the transport is half the entertainment",
+        "LX Factory and riverside paths — room to run, snacks nearby"
+      ],
+      "note": "Lisbon is built on steep hills with slippery cobbles — comfy shoes matter, and a carrier beats a stroller in Alfama."
+    },
+    "Prague": {
+      "vibe": "A fairytale old town of spires, bridges and cobbled lanes, with beer halls and cafés tucked into every side street. Compact enough to walk almost everywhere.",
+      "food": [
+        "Svíčková — beef in creamy root-vegetable sauce with dumplings",
+        "Trdelník — chimney cake rolled in sugar, sold on every corner",
+        "Czech beer — pilsner in a proper beer hall costs less than a Toronto coffee"
+      ],
+      "fun": [
+        "Charles Bridge at sunrise — statues, river mist, almost no crowds",
+        "Prague Castle and St. Vitus Cathedral — the city's crown jewel",
+        "Astronomical Clock — the hourly show in the Old Town Square"
+      ],
+      "kids": [
+        "Prague Zoo — regularly ranked among the world's best, with a chairlift",
+        "Toy Museum and Lego Museum — small, central, rainy-day gold",
+        "Petřín Hill funicular and mirror maze — a mini Eiffel Tower on top"
+      ],
+      "note": "January–April is cold and can be grey; the upside is thinner crowds and cheaper hotels. Book castle tickets ahead on weekends."
+    },
+    "Zurich": {
+      "vibe": "Clean, calm and quietly beautiful — a lakefront old town with church spires, swimming spots and mountains on the horizon. Expensive, but the flight deal softens that.",
+      "food": [
+        "Zürcher Geschnetzeltes — sliced veal in cream sauce with rösti",
+        "Fondue and raclette — melted cheese is a food group here",
+        "Sprüngli Luxemburgerli — tiny macarons from the famous Bahnhofstrasse shop"
+      ],
+      "fun": [
+        "Lake Zurich boat ride — the easiest scenic hour in the city",
+        "Altstadt lanes — Grossmünster towers and Lindenhof viewpoint",
+        "Day trip to Lucerne or Rhine Falls — both about an hour away"
+      ],
+      "kids": [
+        "Swiss National Museum — hands-on exhibits by the main station",
+        "Lake swimming areas (Badis) — in warmer months, very local",
+        "Uetliberg train — a little mountain railway to a panorama over the city"
+      ],
+      "note": "Switzerland is pricey once you land — budget more for food and trains, or self-cater from Coop/Migros supermarkets."
+    },
+    "Stockholm": {
+      "vibe": "A capital spread across islands — waterfront promenades, colourful Gamla Stan lanes and design shops everywhere. Crisp air, cinnamon buns, fika breaks.",
+      "food": [
+        "Kanelbulle — the cinnamon bun, ideally with coffee at fika time",
+        "Swedish meatballs — with lingonberries and pickles, the real version",
+        "Smörgåsbord and pickled herring — for the brave, at a classic hall"
+      ],
+      "fun": [
+        "Gamla Stan — the old town's alleys, palace and Nobel Prize Museum",
+        "Vasa Museum — a 17th-century warship raised almost intact",
+        "Archipelago ferry — hop to a nearby island for a few hours"
+      ],
+      "kids": [
+        "Junibacken — Pippi Longstocking's storybook world by the water",
+        "Skansen open-air museum — old Swedish houses and Nordic animals",
+        "ABBA Museum — singalong booths, fun even for small dancers"
+      ],
+      "note": "Winter days are short and cold; pack layers and plan museum time. Card payments are accepted almost everywhere — cash is rarely needed."
+    },
+    "Cardiff": {
+      "vibe": "A friendly, walkable Welsh capital — a castle in the middle of town, Victorian arcades, rugby energy and a regenerated bay waterfront.",
+      "food": [
+        "Welsh cakes — griddled, sugared, best warm from a market stall",
+        "Cawl — traditional Welsh stew, hearty and simple",
+        "Cardiff Market — laverbread, bara brith and local cheese under one roof"
+      ],
+      "fun": [
+        "Cardiff Castle — Roman walls, Norman keep and ornate Victorian rooms",
+        "Principality Stadium tour — if rugby is on, the city buzzes",
+        "Cardiff Bay — waterfront walks, the Wales Millennium Centre, boat trips"
+      ],
+      "kids": [
+        "Techniquest science centre — hands-on exhibits in the Bay",
+        "St Fagans open-air museum — historic Welsh buildings, free entry",
+        "Bute Park — huge green space right behind the castle"
+      ],
+      "note": "May–June is some of Wales' driest weather, but pack a rain layer anyway. The train to the Valleys or coast makes easy day trips."
+    },
+    "Bermuda": {
+      "vibe": "Pink-sand beaches, pastel houses and turquoise water, with a polished, quiet feel. Small enough to see a lot in a few days.",
+      "food": [
+        "Bermuda fish sandwich — fried fish on raisin bread, a local legend",
+        "Fish chowder — dark, peppery, with sherry peppers and rum",
+        "Rum swizzle — the island's signature cocktail"
+      ],
+      "fun": [
+        "Horseshoe Bay — the famous pink-sand beach",
+        "Crystal Caves — underground lakes and formations",
+        "St. George's — a UNESCO-listed old town of lanes and forts"
+      ],
+      "kids": [
+        "Bermuda Aquarium, Museum & Zoo — compact and very doable",
+        "Shelly Bay and Clearwater Beach — calm, shallow water for little swimmers",
+        "Glass-bottom boat tours — reefs and shipwrecks without getting wet"
+      ],
+      "note": "Bermuda is expensive for food and lodging, and visitors can't rent cars — buses, ferries and scooters are how you get around."
+    },
+    "Montego Bay": {
+      "vibe": "Jamaica's classic resort coast — warm sea, jerk smoke in the air, reggae drifting from beach bars. Easy, sunny, unhurried.",
+      "food": [
+        "Jerk chicken and pork — Scotch bonnet heat, straight off the grill",
+        "Ackee and saltfish — Jamaica's national dish, usually at breakfast",
+        "Fresh coconut and tropical fruit — from roadside stalls"
+      ],
+      "fun": [
+        "Doctor's Cave Beach — clear, calm water in the middle of town",
+        "Luminous Lagoon — glowing water on a night boat ride",
+        "Day trip to Negril — Seven Mile Beach and cliff divers at Rick's Cafe"
+      ],
+      "kids": [
+        "Resort pools and calm beach coves — the main event for small kids",
+        "Glass-bottom boats and gentle snorkelling over the reef",
+        "Dunn's River Falls day trip — climbable falls near Ocho Rios"
+      ],
+      "note": "The $343 fare is base-only; with a carry-on it's $483, and Flair can drop routes — have a backup plan and travel insurance."
+    },
+    "Manta": {
+      "vibe": "A working Pacific port city in Ecuador — fishing boats, wide beaches and some of the freshest seafood on the coast. Less polished, more real.",
+      "food": [
+        "Ceviche — shrimp or fish cured in lime, with popcorn and plantain chips",
+        "Encebollado — tuna soup that's Ecuador's beloved hangover cure",
+        "Bolón de verde — fried plantain balls with cheese or pork"
+      ],
+      "fun": [
+        "Playa Murciélago — the main city beach and boardwalk",
+        "Montecristi day trip — birthplace of the real Panama hat",
+        "Machalilla National Park — Los Frailes beach, one of Ecuador's prettiest"
+      ],
+      "kids": [
+        "Beach time at Santa Marianita — calmer water, kite-surfing to watch",
+        "Whale watching (Jun–Sep) — humpbacks off the coast",
+        "Malecón boardwalk — evening stroll, snacks and sea breeze"
+      ],
+      "note": "Spanish helps a lot here, and the city is a base more than a resort — plan day trips along the coast. Check current travel advisories for Ecuador before booking."
+    },
+    "Shanghai": {
+      "vibe": "China's futuristic showcase — a neon skyline across from colonial-era Bund buildings, soup dumplings at midnight and neighbourhoods that change every few blocks.",
+      "food": [
+        "Xiaolongbao — soup dumplings, eaten carefully with black vinegar",
+        "Shengjianbao — pan-fried pork buns with crispy bottoms",
+        "Scallion oil noodles — simple, glossy, deeply savoury"
+      ],
+      "fun": [
+        "The Bund at night — the skyline light show across the Huangpu",
+        "Yu Garden and old town — Ming-dynasty garden amid snack streets",
+        "Shanghai Tower observatory — one of the world's highest viewing decks"
+      ],
+      "kids": [
+        "Shanghai Ocean Aquarium — long underwater tunnel by the Pearl Tower",
+        "Shanghai Natural History Museum — dinosaurs and a huge atrium",
+        "Maglev train to the airport — 430 km/h, kids love it"
+      ],
+      "note": "Most Canadians need a visa for China (transit exemptions exist for short stays) — sort entry rules well before booking. Mobile payment dominates; carry some cash and a working eSIM/VPN plan."
+    },
+    "Tokyo": {
+      "vibe": "The world's biggest city, somehow also its most orderly — shrines between skyscrapers, perfect convenience-store snacks and a different neighbourhood universe every train stop.",
+      "food": [
+        "Ramen — pick a style, slurp loudly, it's polite",
+        "Sushi at a conveyor-belt shop — fresh, fast, kid-friendly",
+        "Depachika food halls — department-store basements full of beautiful food"
+      ],
+      "fun": [
+        "Asakusa and Sensō-ji — Tokyo's oldest temple and snack street",
+        "Shibuya crossing and Harajuku — the famous scramble and fashion lanes",
+        "TeamLab or a sento bathhouse — digital art or a local soak"
+      ],
+      "kids": [
+        "Ueno Zoo and museums — pandas plus a whole park of museums",
+        "Pokémon Center and toy floors — budget a souvenir allowance",
+        "Ghibli Museum (book far ahead) or KidZania role-play city"
+      ],
+      "note": "February–March is cold but clear, with plum blossoms late in the window. Book popular attractions (Ghibli, teamLab, Shibuya Sky) weeks ahead."
+    },
+    "Puerto Plata": {
+      "vibe": "The Dominican Republic's north coast — golden beaches backed by green mountains, a historic old town and a cable car up Mount Isabel de Torres.",
+      "food": [
+        "La bandera — rice, beans and stewed meat, the Dominican staple",
+        "Mangu — mashed plantains with pickled onions, usually breakfast",
+        "Fresh seafood by the beach — grilled fish with tostones"
+      ],
+      "fun": [
+        "Mount Isabel cable car — views over the coast and a Christ statue",
+        "27 Waterfalls of Damajagua — slide and jump down natural pools",
+        "Fortaleza San Felipe and the old town — colonial history by the sea"
+      ],
+      "kids": [
+        "Resort pools, kids' club (ages 4–11) and beach — all on site",
+        "Ocean World — dolphin and sea lion shows nearby",
+        "Monkeyland-style excursions — gentle animal encounters in the hills"
+      ],
+      "note": "The Senator resort is at Cofresí, west of Puerto Plata's old town — find the purple “Your resort” pin on the map above, with the POP airport pin to the east. This package departs Dec 14 and must be booked by then — passports, time off and childcare need to already line up. Confirm what's included before paying."
+    },
+    "Riviera Maya": {
+      "vibe": "Mexico's Caribbean coast south of Cancún — white sand, cenotes (natural sinkhole pools), Maya ruins and jungle-meets-beach resorts.",
+      "food": [
+        "Tacos al pastor — spit-roasted pork with pineapple and cilantro",
+        "Cochinita pibil — Yucatecan slow-roasted pork in banana leaf",
+        "Fresh ceviche and guacamole — better here than anywhere back home"
+      ],
+      "fun": [
+        "Cenote swim — crystal-clear freshwater sinkholes in the jungle",
+        "Tulum ruins — Maya temples on a cliff over the sea",
+        "Akumal snorkelling — sea turtles in the bay (go early, follow the rules)"
+      ],
+      "kids": [
+        "Resort water parks and kids' clubs — built for family weeks",
+        "Xcaret or Xel-Há eco-parks — rivers, animals and shows",
+        "Calm resort beaches — shallow entry, good for toddlers with supervision"
+      ],
+      "note": "The Bahia Principe Explore Coba resort is just south of Akumal — find the purple “Your resort” pin on the map above, with the CUN airport pin far to the northeast, about an hour-plus away by road. Transfers are included in this package, which helps. Sargassum seaweed varies by season."
+    },
+    "Mediterranean cruise": {
+      "vibe": "Three countries in a week without repacking — Barcelona's Gaudí streets, the French Riviera at Cannes, then Florence/Pisa and Rome from Italian ports.",
+      "food": [
+        "Tapas in Barcelona — patatas bravas, jamón, pan con tomate",
+        "Pizza and pasta in Italy — port days are eating days",
+        "Ship dining — included main restaurants, specialty spots extra"
+      ],
+      "fun": [
+        "Sagrada Família — book tickets before you sail",
+        "Cannes and the Riviera — promenade, old town, beach clubs",
+        "Rome in a day — Colosseum and Trastevere from Civitavecchia port"
+      ],
+      "kids": [
+        "Ship pools, kids' clubs and shows — sea days are easy",
+        "Barcelona's Park Güell — mosaic salamander and city views",
+        "Gelato in every port — a very motivating itinerary"
+      ],
+      "note": "Port fees and taxes ($189.28) are extra, the Barcelona hotel is 2-star, and January Mediterranean weather is cool — pack layers, not just swimwear. Membership may be required to book."
+    },
+    "Western Caribbean cruise": {
+      "vibe": "A New Year week of warm ports — Cozumel's reefs, Costa Maya's beach clubs and Grand Cayman's famous Seven Mile Beach, with sea days to do nothing.",
+      "food": [
+        "Tacos and ceviche in Cozumel — eat ashore at least once",
+        "Ship dining — main dining room included, drinks packages extra",
+        "Grand Cayman seafood — conch fritters and fresh catch"
+      ],
+      "fun": [
+        "Snorkelling or diving Cozumel's reef — some of the Caribbean's best",
+        "Stingray City, Grand Cayman — stand with rays on a sandbar",
+        "Costa Maya beach clubs and Maya ruins at Chacchoben"
+      ],
+      "kids": [
+        "Adventure Ocean kids' club and ship pools/slides",
+        "Beach days with calm, shallow water at each port",
+        "Balcony cabin — sunrise views and a quiet nap spot"
+      ],
+      "note": "Confirm what's included in the $2,085 (drinks, gratuities, transfers and excursions are usually extra) and check the flight times to Tampa before booking."
+    },
+    "Nassau": {
+      "vibe": "The Bahamas' capital on New Providence — turquoise water and white sand a short hop from downtown's colonial streets, with Paradise Island's mega-resorts across the bridge. English-speaking and only about 3.5 hours from Toronto.",
+      "food": [
+        "Conch everything — salad, cracked conch and fritters at the Arawak Cay Fish Fry",
+        "Peas 'n' rice and Bahamian macaroni — the classic sides with fried fish or chicken",
+        "Guava duff — steamed guava pastry with rum butter sauce for dessert"
+      ],
+      "fun": [
+        "Cable Beach and Junkanoo Beach — the resort strip's sand, or the walkable beach by downtown",
+        "Queen's Staircase and Fort Fincastle — limestone steps and harbour views in the middle of town",
+        "Paradise Island — Atlantis's aquariums and water park, or a boat day to nearby cays"
+      ],
+      "kids": [
+        "Atlantis Aquaventure — slides, lazy river and The Dig aquarium (day passes book up)",
+        "Ardastra Gardens — marching flamingos and a small, manageable wildlife centre",
+        "Calm, shallow water at Cable Beach and Junkanoo Beach — easy first swims"
+      ],
+      "note": "The $454 example was Dec 5–12, 2026; the source says February and April dates were nearly as low, so check those first. Nassau is pricey once you land — resort food and taxis add up — and traffic drives on the left."
+    },
+    "Puerto Vallarta": {
+      "vibe": "A real Mexican city wrapped around Banderas Bay — a cobbled old town and church tower, a sculpture-lined Malecón, jungle hills behind and sunset over the Pacific every night.",
+      "food": [
+        "Tacos al pastor — carved off the spit at Zona Romántica stands, salsa on the side",
+        "Mariscos — aguachile, ceviche and pescado zarandeado (grilled split fish) by the beach",
+        "Birria and pozole — Jalisco comfort food when you want a break from seafood"
+      ],
+      "fun": [
+        "The Malecón at sunset — sculptures, street performers and the Los Muertos pier sail",
+        "Playa Los Muertos — the main city beach, palapa restaurants and people-watching",
+        "Boat day to Yelapa or the Islas Marietas — waterfalls, or the famous hidden beach (permits are limited)"
+      ],
+      "kids": [
+        "Los Muertos in the morning — calmer water before the afternoon breeze",
+        "Aquaventuras Park — water slides and a lazy river north of the airport",
+        "Malecón sculptures and ice cream — an easy evening wander with little legs"
+      ],
+      "note": "This is Flair, so only a small personal item is included — carry-on and checked bags cost extra and can change the math fast, especially with baby gear. The examples are December 2026 dates (Dec 6–13, 6–17, 6–19, 6–20 and 13–22), so check availability before planning around them."
+    },
+    "Catania": {
+      "vibe": "Sicily's second city, built from black lava stone under Mount Etna — baroque squares, a shouting fish market, granita for breakfast and the volcano smoking on the horizon.",
+      "food": [
+        "Arancini — Catania's are cone-shaped; try ragù and pistachio versions",
+        "Pasta alla Norma — eggplant, tomato and salted ricotta, the city's signature dish",
+        "Granita with brioche — almond or pistachio, eaten for breakfast like a local"
+      ],
+      "fun": [
+        "Piazza del Duomo — the lava-stone elephant fountain and cathedral, then coffee in the square",
+        "Mount Etna day trip — cable car and craters on Europe's most active volcano (weather permitting)",
+        "Aci Trezza or Taormina — lava-islet fishing village nearby, or the famous hill town by train"
+      ],
+      "kids": [
+        "Granita and gelato stops — very motivating sightseeing fuel",
+        "Orto Botanico — shady botanical garden paths and giant succulents",
+        "Etna's cable car — a volcano is a hard day trip to beat (pack warm layers)"
+      ],
+      "note": "The example is Dec 7–14, 2026 with 1 stop each way and about 14.6 hours outbound — a long travel day, and the connecting city depends on the airline (Delta, KLM or Air France). December in Catania is mild, but Etna is cold and windy and the sea is chilly for swimming."
+    }
+  },
+  "photos": {
+    "Lisbon": {
+      "slug": "lisbon",
+      "hero": "Alfama rooftops over the Tagus",
+      "food": "Pastéis de nata, still warm",
+      "fun": "Belém Tower on the river"
+    },
+    "Prague": {
+      "slug": "prague",
+      "hero": "Charles Bridge and Prague Castle",
+      "food": "Trdelník from a street stall",
+      "fun": "Astronomical Clock, Old Town"
+    },
+    "Zurich": {
+      "slug": "zurich",
+      "hero": "Zurich old town and the Limmat",
+      "food": "Fondue night",
+      "fun": "A lake-boat day in Switzerland"
+    },
+    "Stockholm": {
+      "slug": "stockholm",
+      "hero": "Gamla Stan from the water",
+      "food": "Kanelbulle and coffee — fika",
+      "fun": "The Vasa warship, raised intact"
+    },
+    "Cardiff": {
+      "slug": "cardiff",
+      "hero": "Cardiff Castle keep",
+      "food": "Welsh cakes at the market",
+      "fun": "Cardiff Bay waterfront"
+    },
+    "Bermuda": {
+      "slug": "bermuda",
+      "hero": "Pink sand at Horseshoe Bay",
+      "food": "Bermuda fish sandwich",
+      "fun": "Crystal Caves underground lake"
+    },
+    "Montego Bay": {
+      "slug": "montego",
+      "hero": "Jamaica's turquoise coast",
+      "food": "Jerk chicken off the grill",
+      "fun": "Seven Mile Beach, Negril"
+    },
+    "Manta": {
+      "slug": "manta",
+      "hero": "Manta's Pacific beachfront",
+      "food": "Shrimp ceviche with plantain chips",
+      "fun": "Los Frailes beach, Machalilla"
+    },
+    "Shanghai": {
+      "slug": "shanghai",
+      "hero": "The Bund and Pudong at night",
+      "food": "Xiaolongbao soup dumplings",
+      "fun": "Yu Garden old town"
+    },
+    "Tokyo": {
+      "slug": "tokyo",
+      "hero": "Sensō-ji temple, Asakusa",
+      "food": "A bowl of Tokyo ramen",
+      "fun": "Shibuya crossing at night"
+    },
+    "Puerto Plata": {
+      "slug": "puertoplata",
+      "hero": "Cable car over Puerto Plata",
+      "food": "Mangú with pickled onions",
+      "fun": "27 Waterfalls of Damajagua"
+    },
+    "Riviera Maya": {
+      "slug": "rivieramaya",
+      "hero": "Tulum ruins over the sea",
+      "food": "Tacos al pastor",
+      "fun": "Swimming in a cenote"
+    },
+    "Mediterranean cruise": {
+      "slug": "medcruise",
+      "hero": "Barcelona's Sagrada Família",
+      "food": "Patatas bravas tapas",
+      "fun": "Rome's Colosseum"
+    },
+    "Western Caribbean cruise": {
+      "slug": "caribcruise",
+      "hero": "Western Caribbean beach day",
+      "food": "Fish tacos and ceviche ashore",
+      "fun": "Stingrays in Grand Cayman"
+    },
+    "Nassau": {
+      "slug": "nassau",
+      "hero": "Cable Beach, Nassau",
+      "food": "Conch fritters with dipping sauce",
+      "fun": "Queen's Staircase, Nassau"
+    },
+    "Puerto Vallarta": {
+      "slug": "puertovallarta",
+      "hero": "Los Muertos pier at sunset",
+      "food": "Al pastor carved off the spit",
+      "fun": "Playa Los Muertos, Zona Romántica"
+    },
+    "Catania": {
+      "slug": "catania",
+      "hero": "Catania under Mount Etna",
+      "food": "Arancini, Catania style",
+      "fun": "Piazza del Duomo and the elephant fountain"
+    }
+  },
+  "spots": {
+    "Lisbon": [
+      [
+        "Belém Tower",
+        "sight",
+        "Belém",
+        38.69285,
+        -9.2158,
+        "The riverfront fortress in Belém — go near golden hour, then get custard tarts nearby."
+      ],
+      [
+        "Jerónimos Monastery",
+        "sight",
+        "Belém",
+        38.69792,
+        -9.20658,
+        "Ornate cloisters a short walk from the tower. Book tickets ahead; lines build fast."
+      ],
+      [
+        "Pastéis de Belém",
+        "food",
+        "Belém",
+        38.69748,
+        -9.20323,
+        "The original custard tart shop — eat them still warm, dusted with cinnamon."
+      ],
+      [
+        "Time Out Market",
+        "food",
+        "Cais do Sodré",
+        38.70723,
+        -9.14579,
+        "One big hall of Lisbon food stalls, easy when everyone wants something different."
+      ],
+      [
+        "Oceanário de Lisboa",
+        "kids",
+        "Parque das Nações",
+        38.7635,
+        -9.09372,
+        "A huge central tank with sharks and rays — one of Europe's best aquariums."
+      ],
+      [
+        "Portas do Sol viewpoint",
+        "sight",
+        "Alfama",
+        38.71216,
+        -9.13048,
+        "Alfama rooftops and the river below, best at sunset as tram 28 rattles past."
+      ]
+    ],
+    "Prague": [
+      [
+        "Charles Bridge",
+        "sight",
+        "Old Town",
+        50.08649,
+        14.41123,
+        "Statue-lined bridge over the Vltava — go at sunrise for mist and almost no crowds."
+      ],
+      [
+        "Prague Castle",
+        "sight",
+        "Hradčany",
+        50.09108,
+        14.40163,
+        "The city's crown jewel: palace courtyards and St. Vitus Cathedral above the river."
+      ],
+      [
+        "Astronomical Clock",
+        "sight",
+        "Old Town Square",
+        50.08704,
+        14.42067,
+        "The hourly show on the Old Town Hall — arrive a few minutes early for a spot."
+      ],
+      [
+        "Prague Zoo",
+        "kids",
+        "Troja",
+        50.11775,
+        14.40637,
+        "Regularly ranked among the world's best zoos, with a chairlift up the hill."
+      ],
+      [
+        "Petřín Tower",
+        "nature",
+        "Petřín Hill",
+        50.08352,
+        14.39508,
+        "A mini Eiffel Tower — ride the funicular up, then try the mirror maze."
+      ],
+      [
+        "Lokál Dlouhááá",
+        "food",
+        "Old Town",
+        50.09066,
+        14.42577,
+        "A proper Czech beer hall: fresh pilsner and classics like svíčková with dumplings."
+      ]
+    ],
+    "Zurich": [
+      [
+        "Grossmünster",
+        "sight",
+        "Altstadt",
+        47.37007,
+        8.54405,
+        "The twin-towered church that anchors the old town skyline along the Limmat."
+      ],
+      [
+        "Lindenhof",
+        "sight",
+        "Altstadt",
+        47.37302,
+        8.54089,
+        "A quiet hilltop square with the classic view over rooftops and the river."
+      ],
+      [
+        "Bürkliplatz",
+        "nature",
+        "Lake Zurich",
+        47.36719,
+        8.54081,
+        "Where lake boats leave — the easiest scenic hour in the city starts here."
+      ],
+      [
+        "Swiss National Museum",
+        "kids",
+        "By the main station",
+        47.37906,
+        8.54035,
+        "Hands-on Swiss history in a castle-like building, great on a cold day."
+      ],
+      [
+        "Uetliberg",
+        "nature",
+        "Above the city",
+        47.35137,
+        8.49024,
+        "A little mountain railway to a panorama over Zurich, the lake and the Alps."
+      ],
+      [
+        "Confiserie Sprüngli",
+        "food",
+        "Paradeplatz",
+        47.36943,
+        8.53922,
+        "Tiny Luxemburgerli macarons from the famous Bahnhofstrasse chocolate shop."
+      ]
+    ],
+    "Stockholm": [
+      [
+        "Royal Palace & Gamla Stan",
+        "sight",
+        "Gamla Stan",
+        59.32682,
+        18.07172,
+        "Colourful old-town lanes around the palace — start here and wander."
+      ],
+      [
+        "Vasa Museum",
+        "sight",
+        "Djurgården",
+        59.32802,
+        18.0914,
+        "A 17th-century warship raised almost intact. Genuinely jaw-dropping up close."
+      ],
+      [
+        "Junibacken",
+        "kids",
+        "Djurgården",
+        59.32962,
+        18.08989,
+        "Pippi Longstocking's storybook world by the water, made for small kids."
+      ],
+      [
+        "Skansen",
+        "kids",
+        "Djurgården",
+        59.32632,
+        18.10586,
+        "Open-air museum of old Swedish houses, plus Nordic animals to spot."
+      ],
+      [
+        "ABBA The Museum",
+        "kids",
+        "Djurgården",
+        59.3251,
+        18.09679,
+        "Singalong booths and costumes — fun even for very small dancers."
+      ],
+      [
+        "Vete-Katten",
+        "food",
+        "Norrmalm",
+        59.33235,
+        18.06248,
+        "A classic fika stop: cinnamon bun and coffee, the Swedish way."
+      ]
+    ],
+    "Cardiff": [
+      [
+        "Cardiff Castle",
+        "sight",
+        "City centre",
+        51.4822,
+        -3.18123,
+        "Roman walls, a Norman keep and ornate Victorian rooms, right in the middle of town."
+      ],
+      [
+        "Cardiff Market",
+        "food",
+        "City centre",
+        51.4802,
+        -3.1786,
+        "Welsh cakes warm from the griddle, plus laverbread, bara brith and local cheese."
+      ],
+      [
+        "Principality Stadium",
+        "sight",
+        "City centre",
+        51.47821,
+        -3.18263,
+        "Wales' rugby cathedral — if a match is on, the whole city buzzes."
+      ],
+      [
+        "Cardiff Bay",
+        "sight",
+        "The Bay",
+        51.46486,
+        -3.16326,
+        "Waterfront walks by the Wales Millennium Centre, with boat trips from the harbour."
+      ],
+      [
+        "Techniquest",
+        "kids",
+        "Cardiff Bay",
+        51.46264,
+        -3.16779,
+        "Hands-on science exhibits kids can actually touch, right in the Bay."
+      ],
+      [
+        "St Fagans Museum",
+        "kids",
+        "St Fagans",
+        51.48668,
+        -3.27309,
+        "Historic Welsh buildings rebuilt in parkland — and entry is free."
+      ]
+    ],
+    "Bermuda": [
+      [
+        "Horseshoe Bay",
+        "beach",
+        "Southampton",
+        32.25152,
+        -64.82203,
+        "The famous pink-sand beach, with turquoise water and rock coves to explore."
+      ],
+      [
+        "Art Mel's Spicy Dicy",
+        "food",
+        "Hamilton",
+        32.30419,
+        -64.77872,
+        "Home of the Bermuda fish sandwich — fried fish on raisin bread, a local legend."
+      ],
+      [
+        "Aquarium, Museum & Zoo",
+        "kids",
+        "Flatts Village",
+        32.32356,
+        -64.73755,
+        "Compact and very doable with kids: reef fish, seals and island wildlife."
+      ],
+      [
+        "Shelly Bay",
+        "beach",
+        "Hamilton Parish",
+        32.33286,
+        -64.73932,
+        "Calm, shallow water — the gentle beach pick for little swimmers."
+      ],
+      [
+        "Crystal & Fantasy Caves",
+        "nature",
+        "Hamilton Parish",
+        32.34955,
+        -64.71341,
+        "Underground lakes and formations you cross on floating walkways."
+      ],
+      [
+        "St. Peter's Church",
+        "sight",
+        "St. George's",
+        32.37848,
+        -64.68834,
+        "In the UNESCO-listed old town of lanes and forts at the island's east end."
+      ]
+    ],
+    "Montego Bay": [
+      [
+        "Doctor's Cave Beach",
+        "beach",
+        "Montego Bay",
+        18.48672,
+        -77.92897,
+        "Clear, calm water in the middle of town — the easy beach day."
+      ],
+      [
+        "Scotchies",
+        "food",
+        "Montego Bay",
+        18.45366,
+        -77.92301,
+        "Jerk chicken and pork straight off the grill, Scotch bonnet heat and all."
+      ],
+      [
+        "Luminous Lagoon",
+        "nature",
+        "Falmouth",
+        18.48359,
+        -77.62891,
+        "A night boat ride on water that glows as it moves. Magical after dark."
+      ],
+      [
+        "Dunn's River Falls",
+        "nature",
+        "Ocho Rios",
+        18.41688,
+        -77.13865,
+        "Climbable terraced falls that pour straight into the sea."
+      ],
+      [
+        "Seven Mile Beach",
+        "beach",
+        "Negril",
+        18.30245,
+        -78.33853,
+        "Negril's long, soft-sand strip — worth the day trip west."
+      ],
+      [
+        "Rick's Cafe",
+        "sight",
+        "Negril",
+        18.25435,
+        -78.36329,
+        "Cliff divers and sunset over the West End cliffs."
+      ]
+    ],
+    "Manta": [
+      [
+        "Playa Murciélago",
+        "beach",
+        "Manta",
+        -0.94047,
+        -80.73069,
+        "The main city beach and boardwalk — sunset strolls and snacks by the sea."
+      ],
+      [
+        "Mercado de Mariscos",
+        "food",
+        "Playita Mía",
+        -0.95039,
+        -80.70894,
+        "The seafood market by the beach: shrimp ceviche with plantain chips."
+      ],
+      [
+        "Manta fishing port",
+        "sight",
+        "Manta",
+        -0.93196,
+        -80.72087,
+        "A working Pacific port — fishing boats, fresh catch and real coastal Ecuador."
+      ],
+      [
+        "Montecristi",
+        "sight",
+        "Montecristi",
+        -1.04904,
+        -80.65995,
+        "Birthplace of the real Panama hat — watch them being woven by hand."
+      ],
+      [
+        "Santa Marianita",
+        "beach",
+        "Santa Marianita",
+        -0.98317,
+        -80.83338,
+        "Calmer water west of town, with kite-surfers to watch from the sand."
+      ],
+      [
+        "Los Frailes Beach",
+        "beach",
+        "Machalilla",
+        -1.49504,
+        -80.79369,
+        "One of Ecuador's prettiest beaches, inside Machalilla National Park."
+      ]
+    ],
+    "Shanghai": [
+      [
+        "The Bund",
+        "sight",
+        "Huangpu riverfront",
+        31.23803,
+        121.48614,
+        "Colonial-era buildings facing the neon Pudong skyline — go after dark for the light show."
+      ],
+      [
+        "Yu Garden",
+        "sight",
+        "Old City",
+        31.22917,
+        121.4875,
+        "A Ming-dynasty garden tucked into snack streets in the old town."
+      ],
+      [
+        "Shanghai Tower",
+        "sight",
+        "Lujiazui",
+        31.2355,
+        121.501,
+        "One of the world's highest viewing decks, above the whole city."
+      ],
+      [
+        "Shanghai Ocean Aquarium",
+        "kids",
+        "Lujiazui",
+        31.242554,
+        121.49717,
+        "A long underwater tunnel by the Pearl Tower — an easy kid win."
+      ],
+      [
+        "Natural History Museum",
+        "kids",
+        "Jing'an",
+        31.23688,
+        121.45801,
+        "Dinosaurs and a huge light-filled atrium, great for a rainy day."
+      ],
+      [
+        "Xintiandi",
+        "food",
+        "Xintiandi",
+        31.22194,
+        121.4705,
+        "Shikumen lane houses turned into restaurants — hunt xiaolongbao nearby."
+      ]
+    ],
+    "Tokyo": [
+      [
+        "Sensō-ji Temple",
+        "sight",
+        "Asakusa",
+        35.71476,
+        139.79666,
+        "Tokyo's oldest temple, down a snack-lined shopping street."
+      ],
+      [
+        "Ueno Zoo",
+        "kids",
+        "Ueno Park",
+        35.71638,
+        139.77251,
+        "Pandas, plus a whole park of museums around it."
+      ],
+      [
+        "Shibuya Crossing",
+        "sight",
+        "Shibuya",
+        35.65967,
+        139.7008,
+        "The famous scramble — cross it, then watch it from above."
+      ],
+      [
+        "Ichiran Ramen",
+        "food",
+        "Shibuya",
+        35.66111,
+        139.70092,
+        "Solo-booth tonkotsu ramen: pick your richness, slurp loudly, it's polite."
+      ],
+      [
+        "Pokémon Center Shibuya",
+        "kids",
+        "Shibuya",
+        35.66194,
+        139.6984,
+        "Budget a souvenir allowance — this one is hard to leave empty-handed."
+      ],
+      [
+        "teamLab Planets",
+        "kids",
+        "Toyosu",
+        35.64904,
+        139.78989,
+        "Barefoot digital-art rooms you wade through. Book well ahead."
+      ]
+    ],
+    "Puerto Plata": [
+      [
+        "Mount Isabel cable car",
+        "nature",
+        "Puerto Plata",
+        19.78849,
+        -70.71031,
+        "The teleférico up Mount Isabel de Torres for coast-wide views."
+      ],
+      [
+        "Fortaleza San Felipe",
+        "sight",
+        "Puerto Plata",
+        19.80425,
+        -70.69598,
+        "A colonial fort guarding the harbour, with sea views from the walls."
+      ],
+      [
+        "Amber Museum",
+        "sight",
+        "Puerto Plata",
+        19.79645,
+        -70.69213,
+        "Dominican amber — some pieces hold insects millions of years old."
+      ],
+      [
+        "Playa Dorada",
+        "beach",
+        "Playa Dorada",
+        19.77026,
+        -70.65322,
+        "The resort strip's golden beach, backed by green mountains."
+      ],
+      [
+        "Ocean World",
+        "kids",
+        "Cofresí",
+        19.82623,
+        -70.73026,
+        "Dolphin and sea lion shows, plus a snorkel reef for kids."
+      ],
+      [
+        "27 Waterfalls of Damajagua",
+        "nature",
+        "Imbert",
+        19.73172,
+        -70.82579,
+        "Slide and jump down a chain of natural jungle pools."
+      ]
+    ],
+    "Riviera Maya": [
+      [
+        "Quinta Avenida",
+        "food",
+        "Playa del Carmen",
+        20.62533,
+        -87.07313,
+        "The pedestrian strip for tacos, ceviche and an evening stroll."
+      ],
+      [
+        "Xcaret Park",
+        "kids",
+        "Playa del Carmen",
+        20.55,
+        -87.1833,
+        "Rivers, animals and shows in one big eco-park day."
+      ],
+      [
+        "Xel-Há Park",
+        "beach",
+        "Xel-Há",
+        20.45,
+        -87.3,
+        "A natural inlet made for snorkelling, with bikes and cliff jumps."
+      ],
+      [
+        "Akumal Bay",
+        "beach",
+        "Akumal",
+        20.39293,
+        -87.31859,
+        "Sea turtles graze in the bay — go early and follow the guide rules."
+      ],
+      [
+        "Gran Cenote",
+        "nature",
+        "Tulum",
+        20.24656,
+        -87.46423,
+        "Crystal-clear freshwater sinkhole for a jungle swim."
+      ],
+      [
+        "Tulum Ruins",
+        "sight",
+        "Tulum",
+        20.21869,
+        -87.43558,
+        "Maya temples on a cliff over the sea — go early before the heat."
+      ]
+    ],
+    "Mediterranean cruise": [
+      [
+        "Sagrada Família",
+        "sight",
+        "Barcelona",
+        41.38426,
+        2.17511,
+        "Gaudí's still-rising basilica — book tickets before you sail."
+      ],
+      [
+        "Park Güell",
+        "kids",
+        "Barcelona",
+        41.4145,
+        2.15269,
+        "Mosaic salamander, gingerbread houses and city views."
+      ],
+      [
+        "La Boqueria Market",
+        "food",
+        "Barcelona",
+        41.38183,
+        2.17135,
+        "Tapas, jamón and fruit stalls off Las Ramblas — graze your way through."
+      ],
+      [
+        "La Croisette",
+        "beach",
+        "Cannes",
+        43.54909,
+        7.02698,
+        "The Riviera promenade: palm trees, beach clubs and old-town lanes behind."
+      ],
+      [
+        "Leaning Tower of Pisa",
+        "sight",
+        "Pisa (Livorno port)",
+        43.72273,
+        10.39064,
+        "The famous lean, on the Florence/Pisa port day."
+      ],
+      [
+        "Colosseum",
+        "sight",
+        "Rome",
+        41.89151,
+        12.49154,
+        "Rome in a day from Civitavecchia port — pair it with Trastevere for lunch."
+      ]
+    ],
+    "Western Caribbean cruise": [
+      [
+        "Chankanaab Park",
+        "kids",
+        "Cozumel",
+        20.44384,
+        -86.99317,
+        "Beach, snorkelling over the reef and sea-lion shows in one park."
+      ],
+      [
+        "Mahahual Beach",
+        "beach",
+        "Costa Maya",
+        18.71692,
+        -87.70778,
+        "Laid-back beach clubs along a calm, shallow shore."
+      ],
+      [
+        "Chacchoben Ruins",
+        "sight",
+        "Costa Maya",
+        19.0167,
+        -88.1667,
+        "Maya pyramids in the jungle, the classic Costa Maya excursion."
+      ],
+      [
+        "Stingray City",
+        "nature",
+        "Grand Cayman",
+        19.33751,
+        -81.36669,
+        "Stand on a sandbar while gentle rays glide around your legs."
+      ],
+      [
+        "Seven Mile Beach",
+        "beach",
+        "Grand Cayman",
+        19.31704,
+        -81.38382,
+        "Famous soft sand and clear, calm water — the port-day beach."
+      ],
+      [
+        "George Town",
+        "food",
+        "Grand Cayman",
+        19.3034,
+        -81.3863,
+        "The port town: conch fritters and fresh catch before you re-board."
+      ]
+    ],
+    "Nassau": [
+      [
+        "Cable Beach",
+        "beach",
+        "Cable Beach",
+        25.07797,
+        -77.37439,
+        "The resort strip's long white-sand beach west of downtown — calm, clear water and the classic Nassau postcard."
+      ],
+      [
+        "Junkanoo Beach",
+        "beach",
+        "Downtown Nassau",
+        25.07948,
+        -77.34803,
+        "The walkable beach near the cruise port and downtown — an easy first swim, with food and drink stalls behind the sand."
+      ],
+      [
+        "Queen's Staircase",
+        "sight",
+        "Downtown Nassau",
+        25.0731,
+        -77.3377,
+        "66 limestone steps carved by enslaved people in the 1790s, climbing through a shady rock gorge toward Fort Fincastle."
+      ],
+      [
+        "Arawak Cay Fish Fry",
+        "food",
+        "Arawak Cay",
+        25.07982,
+        -77.35822,
+        "A row of local seafood shacks — conch salad, cracked conch and fritters. Go at lunch when it's busy."
+      ],
+      [
+        "Atlantis Paradise Island",
+        "kids",
+        "Paradise Island",
+        25.08375,
+        -77.32128,
+        "The mega-resort across the bridge: Aquaventure water park, aquariums and beaches. Day passes sell out — book ahead."
+      ],
+      [
+        "Ardastra Gardens",
+        "kids",
+        "West Nassau",
+        25.07568,
+        -77.36176,
+        "A small wildlife centre famous for its marching flamingos — an easy hour with little kids."
+      ]
+    ],
+    "Puerto Vallarta": [
+      [
+        "Malecón",
+        "sight",
+        "Centro",
+        20.60884,
+        -105.23486,
+        "The seaside promenade: sculptures, street performers and sunset over Banderas Bay. Start here and wander south."
+      ],
+      [
+        "Our Lady of Guadalupe Church",
+        "sight",
+        "Centro",
+        20.61084,
+        -105.23343,
+        "Puerto Vallarta's crown-topped parish church, a block off the Malecón — the old town's landmark."
+      ],
+      [
+        "Mirador Cerro de la Cruz",
+        "nature",
+        "Centro",
+        20.61044,
+        -105.23185,
+        "A short, steep climb to the cross above town for the full bay-and-rooftops view. Go early or at sunset."
+      ],
+      [
+        "Tacos El Moreno",
+        "food",
+        "Zona Romántica",
+        20.60436,
+        -105.23503,
+        "A beloved taco stand in the Romantic Zone — al pastor off the spit, salsa on the side."
+      ],
+      [
+        "Playa Los Muertos",
+        "beach",
+        "Zona Romántica",
+        20.59791,
+        -105.23953,
+        "The city's main swimming beach, lined with palapa restaurants — the sail-shaped pier is at its north end."
+      ],
+      [
+        "Aquaventuras Park",
+        "kids",
+        "Nuevo Vallarta",
+        20.70275,
+        -105.271,
+        "Water slides and a lazy river north of the airport — the big-kid day out if the beach isn't enough."
+      ]
+    ],
+    "Catania": [
+      [
+        "Piazza del Duomo",
+        "sight",
+        "Centro storico",
+        37.50242,
+        15.08721,
+        "The main square: the lava-stone elephant fountain, the cathedral and café tables. Start here."
+      ],
+      [
+        "La Pescheria fish market",
+        "food",
+        "Centro storico",
+        37.5018,
+        15.08693,
+        "Catania's raucous morning fish market behind the Duomo — swordfish, octopus and shouting vendors. Go before lunch."
+      ],
+      [
+        "Castello Ursino",
+        "sight",
+        "Centro storico",
+        37.49687,
+        15.085,
+        "A 13th-century lava-stone castle that once stood on the shore — now a museum in the old town."
+      ],
+      [
+        "Pasticceria Savia",
+        "food",
+        "Via Etnea",
+        37.5109,
+        15.08556,
+        "Catania's classic pastry stop on Via Etnea — arancini, granita with brioche and cannoli."
+      ],
+      [
+        "Orto Botanico",
+        "kids",
+        "Via Etnea",
+        37.51579,
+        15.08398,
+        "The university botanical garden: shady paths, giant succulents and a calm break from the lava-stone streets."
+      ],
+      [
+        "Aci Trezza",
+        "beach",
+        "Aci Trezza",
+        37.56059,
+        15.15794,
+        "A fishing village north of the city with black-lava Cyclops islets offshore — seafood lunch and a swim."
+      ]
+    ]
+  },
+  "spotCats": {
+    "sight": {
+      "label": "Sight",
+      "icon": "<path d=\"M3 21h18\"/><path d=\"M5.5 21v-8\"/><path d=\"M9.8 21v-8\"/><path d=\"M14.2 21v-8\"/><path d=\"M18.5 21v-8\"/><path d=\"m2.5 10.5 9.5-6.5 9.5 6.5z\"/>"
+    },
+    "food": {
+      "label": "Food",
+      "icon": "<path d=\"M6 3v8\"/><path d=\"M3.5 3v5a2.5 2.5 0 0 0 5 0V3\"/><path d=\"M6 11v10\"/><path d=\"M17.5 3c-1.8 2-2.5 5-2.5 8h2.5v10\"/><path d=\"M17.5 3v8\"/>"
+    },
+    "kids": {
+      "label": "With kids",
+      "icon": "<circle cx=\"12\" cy=\"8\" r=\"5.5\"/><path d=\"m10.8 13.2 1.2 1.8 1.2-1.8\"/><path d=\"M12 15c0 2.5-2 3-2 6\"/>"
+    },
+    "beach": {
+      "label": "Beach",
+      "icon": "<path d=\"M12 3a9 9 0 0 1 9 9H3a9 9 0 0 1 9-9z\"/><path d=\"M12 12v6a3 3 0 0 0 6 0\"/>"
+    },
+    "nature": {
+      "label": "Nature",
+      "icon": "<path d=\"m3 20 6.5-11L14 16l2.5-3.5L21 20z\"/><circle cx=\"17.5\" cy=\"5.5\" r=\"2\"/>"
+    },
+    "airport": {
+      "label": "Airport",
+      "icon": "<path d=\"M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 1-4.5 3.5L13 10 4.8 8.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z\"/>"
+    },
+    "resort": {
+      "label": "Your resort",
+      "icon": "<path d=\"M4 21V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16\"/><path d=\"M2 21h20\"/><path d=\"M9 7h2M13 7h2M9 11h2M13 11h2\"/><path d=\"M10 21v-3h4v3\"/>"
+    }
+  },
+  "yyzT3Lounges": [
+    [
+      "Plaza Premium Lounge — near Gate C32",
+      "International departures. Priority Pass / DragonPass / paid entry."
+    ],
+    [
+      "Air France–KLM Crown Lounge — near Gate C33",
+      "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+    ]
+  ],
+  "yyzT3Note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight.",
+  "yyzT1Lounges": [
+    [
+      "Air Canada Maple Leaf Lounge (International)",
+      "Level 3, Node F, by the E gates. Star Alliance business class, Star Alliance Gold, or eligible Aeroplan cards — not Priority Pass."
+    ],
+    [
+      "Plaza Premium, Gate E77 — closed right now",
+      "Terminal 1's international Plaza Premium is closed in this snapshot, so the E-gate area has no Priority Pass or paid-entry lounge. Pearson points people to the T1 domestic Plaza Premium near Gate D20 instead: enter through domestic security, then allow about 15 minutes to walk to the E gates — decide before security, because you can't go back."
+    ]
+  ],
+  "yyzT1Note": "Terminal 1 splits into sealed domestic, international and U.S. zones, so only the lounges above are in play for this departure.",
+  "flightInfo": {
+    "lisbon-445": {
+      "airports": [
+        [
+          "LIS",
+          "Lisbon Airport (LIS)",
+          "Humberto Delgado · north Lisbon",
+          38.77417,
+          -9.13417,
+          "About 5.5 km north of central Lisbon in a straight line — the Oceanário side of town is closest. This is where you land; the lounges below are for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 3",
+        "sub": "Icelandair to Reykjavík, then Lisbon",
+        "lounges": [
+          [
+            "Plaza Premium Lounge — near Gate C32",
+            "International departures. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "Air France–KLM Crown Lounge — near Gate C33",
+            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+          ]
+        ],
+        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
+      },
+      "back": {
+        "head": "Coming home · Lisbon LIS, Terminal 1",
+        "sub": "Icelandair to Reykjavík, then YYZ — Schengen departures",
+        "lounges": [
+          [
+            "ANA Lounge",
+            "Schengen side, above the Praça Lisboa shopping area near Gate 22. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "TAP Premium Lounge Tejo",
+            "Schengen side. TAP and Star Alliance business class and status, or paid entry bought through TAP."
+          ]
+        ],
+        "note": "Your first flight home is to Reykjavík, inside Schengen, so stay on the Schengen side — don't cross passport control for the non-Schengen lounge."
+      },
+      "sources": [
+        [
+          "Lisbon lounges",
+          "https://thebettertrip.app/lisbon/airport/lounges/"
+        ]
+      ]
+    },
+    "prague-458": {
+      "airports": [
+        [
+          "PRG",
+          "Prague Airport (PRG)",
+          "Václav Havel · west of the city",
+          50.10714,
+          14.26668,
+          "About 12 km west-northwest of the Old Town in a straight line, well past Prague Castle. This is where you land; the lounges below are for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 3",
+        "sub": "Icelandair to Reykjavík, then Prague",
+        "lounges": [
+          [
+            "Plaza Premium Lounge — near Gate C32",
+            "International departures. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "Air France–KLM Crown Lounge — near Gate C33",
+            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+          ]
+        ],
+        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
+      },
+      "back": {
+        "head": "Coming home · Prague PRG, Terminal 2",
+        "sub": "Icelandair to Reykjavík, then YYZ — Schengen departures",
+        "lounges": [
+          [
+            "ERSTE Premier Lounge (Terminal 2)",
+            "Pier D, after security. Priority Pass / LoungeKey / DragonPass, partner business class, or paid entry."
+          ],
+          [
+            "VISA Lounge",
+            "Terminal 2 public area, with its own security lane. Paid entry or eligible Visa cards — Priority Pass isn't accepted."
+          ]
+        ],
+        "note": "Prague splits by border: Terminal 2 is Schengen (your Reykjavík flight), Terminal 1 is non-Schengen. The Terminal 1 lounge isn't reachable for this trip home."
+      },
+      "sources": [
+        [
+          "Prague lounges",
+          "https://www.airportsdata.net/airport-PRG-services/"
+        ]
+      ]
+    },
+    "zurich-460": {
+      "airports": [
+        [
+          "ZRH",
+          "Zurich Airport (ZRH)",
+          "Kloten · north of the city",
+          47.45274,
+          8.56522,
+          "About 8.5 km north of central Zurich in a straight line. This is where you land; the lounges below are for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 3",
+        "sub": "Icelandair to Reykjavík, then Zurich",
+        "lounges": [
+          [
+            "Plaza Premium Lounge — near Gate C32",
+            "International departures. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "Air France–KLM Crown Lounge — near Gate C33",
+            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+          ]
+        ],
+        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
+      },
+      "back": {
+        "head": "Coming home · Zurich ZRH, Schengen gates",
+        "sub": "Icelandair to Reykjavík, then YYZ — Gates A/B side",
+        "lounges": [
+          [
+            "Aspire Lounge (Airside Center)",
+            "Third floor of the Airside Center, Schengen side. Priority Pass / DragonPass / paid entry, any airline."
+          ],
+          [
+            "marhaba Lounge (Airside Center)",
+            "Second floor of the Airside Center, Schengen side. Priority Pass / paid entry."
+          ],
+          [
+            "SWISS Business Lounge A",
+            "Schengen side. SWISS and Star Alliance business class or Star Alliance Gold."
+          ]
+        ],
+        "note": "Zurich sorts lounges by passport zone, not terminal. Your Reykjavík flight leaves from the Schengen side, so the Dock E long-haul lounges aren't the ones to plan around."
+      },
+      "sources": [
+        [
+          "Zurich lounges",
+          "https://layoverindex.com/zrh/lounges/"
+        ]
+      ]
+    },
+    "stockholm-461": {
+      "airports": [
+        [
+          "ARN",
+          "Stockholm Arlanda (ARN)",
+          "Arlanda · north of the city",
+          59.64267,
+          17.93745,
+          "About 35 km north of central Stockholm in a straight line — by far the farthest pin on this map. This is where you land; the lounges below are for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 3",
+        "sub": "Icelandair to Reykjavík, then Stockholm",
+        "lounges": [
+          [
+            "Plaza Premium Lounge — near Gate C32",
+            "International departures. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "Air France–KLM Crown Lounge — near Gate C33",
+            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+          ]
+        ],
+        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
+      },
+      "back": {
+        "head": "Coming home · Stockholm ARN, Terminal 5",
+        "sub": "Icelandair to Reykjavík, then YYZ — Schengen side",
+        "lounges": [
+          [
+            "Pearl Lounge (Terminal 5)",
+            "Near Gate 1 / Pier E, Schengen side. Priority Pass / LoungeKey / DragonPass / paid entry."
+          ],
+          [
+            "SAS Lounge (Terminal 5)",
+            "Near Gate E1. SAS and SkyTeam business class and status; Icelandair lists it for Saga Gold and Saga Premium passengers."
+          ],
+          [
+            "American Express Lounge by Pontus Frithiof",
+            "Terminal 5, between Piers E and F. Amex Platinum / Centurion cardholders."
+          ]
+        ],
+        "note": "Arlanda's lounges sit on the Schengen side, which suits your Reykjavík flight — no passport control between the lounge and the gate."
+      },
+      "sources": [
+        [
+          "Arlanda lounges",
+          "https://finnoytravel.com/en/lounges/guide-to-stockholm-arlanda-lounges/"
+        ]
+      ]
+    },
+    "lisbon-551": {
+      "airports": [
+        [
+          "LIS",
+          "Lisbon Airport (LIS)",
+          "Humberto Delgado · north Lisbon",
+          38.77417,
+          -9.13417,
+          "About 5.5 km north of central Lisbon in a straight line — the Oceanário side of town is closest. This is where you land; the lounges below are for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 1",
+        "sub": "TAP Portugal nonstop to Lisbon",
+        "lounges": [
+          [
+            "Air Canada Maple Leaf Lounge (International)",
+            "Level 3, Node F, by the E gates. Star Alliance business class, Star Alliance Gold, or eligible Aeroplan cards — not Priority Pass."
+          ],
+          [
+            "Plaza Premium, Gate E77 — closed right now",
+            "Terminal 1's international Plaza Premium is closed in this snapshot, so the E-gate area has no Priority Pass or paid-entry lounge. Pearson points people to the T1 domestic Plaza Premium near Gate D20 instead: enter through domestic security, then allow about 15 minutes to walk to the E gates — decide before security, because you can't go back."
+          ]
+        ],
+        "note": "Terminal 1 splits into sealed domestic, international and U.S. zones, so only the lounges above are in play for this departure."
+      },
+      "back": {
+        "head": "Coming home · Lisbon LIS, Terminal 1",
+        "sub": "TAP nonstop to YYZ — non-Schengen departures",
+        "lounges": [
+          [
+            "TAP Premium Lounge Atlântico",
+            "Non-Schengen side, just after passport control. TAP and Star Alliance business class and status, or paid entry bought through TAP."
+          ],
+          [
+            "ANA Lounge",
+            "Schengen side, above the Praça Lisboa shopping area near Gate 22 — before passport control. Priority Pass / DragonPass / paid entry."
+          ]
+        ],
+        "note": "The nonstop home leaves from the non-Schengen pier. Priority Pass only opens the ANA Lounge, so use it before passport control and leave time to cross to your gate."
+      },
+      "sources": [
+        [
+          "Lisbon lounges",
+          "https://thebettertrip.app/lisbon/airport/lounges/"
+        ]
+      ]
+    },
+    "cardiff-570": {
+      "airports": [
+        [
+          "CWL",
+          "Cardiff Airport (CWL)",
+          "Rhoose · southwest of Cardiff",
+          51.39917,
+          -3.33967,
+          "About 14 km southwest of Cardiff Castle in a straight line, out by Rhoose and Barry — farther from the Bay spots than it looks. This is where you land; the lounge below is for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 3",
+        "sub": "WestJet nonstop to Cardiff",
+        "lounges": [
+          [
+            "Plaza Premium Lounge — near Gate C32",
+            "International departures. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "Air France–KLM Crown Lounge — near Gate C33",
+            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+          ]
+        ],
+        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
+      },
+      "back": {
+        "head": "Coming home · Cardiff CWL",
+        "sub": "WestJet nonstop to YYZ",
+        "lounges": [
+          [
+            "51° Executive Lounge",
+            "The airport's only lounge: airside after duty-free, opposite WHSmith. Pre-book or pay for entry; DragonPass when space allows. Priority Pass doesn't open it — members get a dining credit at Y Castell restaurant instead."
+          ]
+        ],
+        "note": "Hours are seasonal and it closes at 6 p.m., so check it against your departure time before counting on it."
+      },
+      "sources": [
+        [
+          "Cardiff lounge",
+          "https://www.airportsdata.net/airport-CWL-services/"
+        ]
+      ]
+    },
+    "bermuda-374": {
+      "airports": [
+        [
+          "BDA",
+          "Bermuda Airport (BDA)",
+          "L.F. Wade · St. George's end",
+          32.35983,
+          -64.70204,
+          "About 11 km northeast of Hamilton in a straight line, at the St. George's end of the island — closer to Crystal Caves than to Horseshoe Bay. This is where you land; the lounge below is for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 3",
+        "sub": "BermudAir nonstop to Bermuda",
+        "lounges": [
+          [
+            "Plaza Premium Lounge — near Gate C32",
+            "International departures. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "Air France–KLM Crown Lounge — near Gate C33",
+            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+          ]
+        ],
+        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
+      },
+      "back": {
+        "head": "Coming home · Bermuda BDA, International Departures",
+        "sub": "BermudAir nonstop to YYZ",
+        "lounges": [
+          [
+            "Primeclass Lounge — International",
+            "International Departures hall. Priority Pass / LoungeKey / DragonPass, or a paid pass; BermudAir business class passengers are included."
+          ]
+        ],
+        "note": "Bermuda has two Primeclass lounges in sealed halls: one for U.S. preclearance flights, one for international flights like yours to Toronto. You can only reach the International one."
+      },
+      "sources": [
+        [
+          "Bermuda lounge",
+          "https://bermudaairport.com/at-the-airport/amenities/primeclass-lounge-international/"
+        ]
+      ]
+    },
+    "montego-bay-343": {
+      "airports": [
+        [
+          "MBJ",
+          "Montego Bay Airport (MBJ)",
+          "Sangster Intl · east edge of town",
+          18.5033,
+          -77.9142,
+          "Right at the east edge of Montego Bay, just past Doctor's Cave Beach — the closest airport-to-town hop on this page. This is where you land; the lounge below is for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 3",
+        "sub": "Flair nonstop to Montego Bay",
+        "lounges": [
+          [
+            "Plaza Premium Lounge — near Gate C32",
+            "International departures. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "Air France–KLM Crown Lounge — near Gate C33",
+            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+          ]
+        ],
+        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
+      },
+      "back": {
+        "head": "Coming home · Montego Bay MBJ, Departures",
+        "sub": "Flair nonstop to YYZ",
+        "lounges": [
+          [
+            "Club Mobay (Departures)",
+            "Mezzanine level opposite Gate 12, after security. Priority Pass / LoungeKey / DragonPass or pre-booked entry, with a kids' play area and fast-track security on booked passes."
+          ]
+        ],
+        "note": "Club Mobay also runs a separate arrivals lounge — that's for landing. The departures lounge above is the one for the flight home."
+      },
+      "sources": [
+        [
+          "Montego Bay lounge",
+          "https://www.airportsdata.net/airport-MBJ-services/"
+        ]
+      ]
+    },
+    "manta-589": {
+      "airports": [
+        [
+          "MEC",
+          "Manta Airport (MEC)",
+          "Eloy Alfaro · northeast Manta",
+          -0.9532,
+          -80.68399,
+          "About 3.5 km northeast of central Manta in a straight line, near the port side of town. This is where you land; the lounge below is for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 1",
+        "sub": "COPA to Panama, then Manta",
+        "lounges": [
+          [
+            "Air Canada Maple Leaf Lounge (International)",
+            "Level 3, Node F, by the E gates. Star Alliance business class, Star Alliance Gold, or eligible Aeroplan cards — not Priority Pass."
+          ],
+          [
+            "Plaza Premium, Gate E77 — closed right now",
+            "Terminal 1's international Plaza Premium is closed in this snapshot, so the E-gate area has no Priority Pass or paid-entry lounge. Pearson points people to the T1 domestic Plaza Premium near Gate D20 instead: enter through domestic security, then allow about 15 minutes to walk to the E gates — decide before security, because you can't go back."
+          ]
+        ],
+        "note": "Terminal 1 splits into sealed domestic, international and U.S. zones, so only the lounges above are in play for this departure."
+      },
+      "back": {
+        "head": "Coming home · Manta MEC",
+        "sub": "COPA to Panama, then YYZ",
+        "lounges": [
+          [
+            "Salas VIP Manta by Layover Stay",
+            "Airside after security, with an international section. Priority Pass / LoungeKey / DragonPass or paid entry."
+          ]
+        ],
+        "note": "This small lounge keeps split, flight-timed hours — mostly mornings — so check whether it's even open around your departure before planning on it."
+      },
+      "sources": [
+        [
+          "Manta lounge",
+          "https://www.airportsdata.net/airport-MEC-services/"
+        ]
+      ]
+    },
+    "shanghai-1065": {
+      "airports": [
+        [
+          "PVG",
+          "Shanghai Pudong (PVG)",
+          "Pudong · far east Shanghai",
+          31.14333,
+          121.80528,
+          "About 34 km east-southeast of the Bund in a straight line, on Shanghai's far eastern edge — the maglev and metro ride into town is part of the trip. This is where you land; the lounges below are for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 1",
+        "sub": "Air China to Beijing, then Shanghai",
+        "lounges": [
+          [
+            "Air Canada Maple Leaf Lounge (International)",
+            "Level 3, Node F, by the E gates. Star Alliance business class, Star Alliance Gold, or eligible Aeroplan cards — not Priority Pass."
+          ],
+          [
+            "Plaza Premium, Gate E77 — closed right now",
+            "Terminal 1's international Plaza Premium is closed in this snapshot, so the E-gate area has no Priority Pass or paid-entry lounge. Pearson points people to the T1 domestic Plaza Premium near Gate D20 instead: enter through domestic security, then allow about 15 minutes to walk to the E gates — decide before security, because you can't go back."
+          ]
+        ],
+        "note": "Terminal 1 splits into sealed domestic, international and U.S. zones, so only the lounges above are in play for this departure."
+      },
+      "back": {
+        "head": "Coming home · Shanghai PVG, Terminal 1",
+        "sub": "China Eastern nonstop to YYZ",
+        "lounges": [
+          [
+            "China Eastern No. 36 Lounge",
+            "Terminal 1 international departures. SkyTeam business class and Elite Plus; Priority Pass only when flying China Eastern or SkyTeam, or paid entry through Plaza Premium."
+          ],
+          [
+            "No. 39 VIP Lounge",
+            "Terminal 1 international departures, near Gate 39. Priority Pass / paid entry on any airline."
+          ]
+        ],
+        "note": "If your gate is in the S1 satellite instead of the main terminal, use the lounges there (China Eastern No. 137, No. 135 VIP) — follow your gate, not this list."
+      },
+      "sources": [
+        [
+          "Pudong lounge",
+          "https://www.plazapremiumlounge.com/en-uk/find/china-regions/mainland-china/Shanghai/Shanghai-Pudong-International-Airport/no36-china-eastern"
+        ]
+      ]
+    },
+    "tokyo-1195": {
+      "airports": [
+        [
+          "HND",
+          "Tokyo Haneda (HND)",
+          "Ōta · south Tokyo",
+          35.55333,
+          139.78111,
+          "About 17.5 km south of central Tokyo in a straight line — the close-in airport. This deal doesn't name an airport, so both Tokyo airports are pinned; check your booking."
+        ],
+        [
+          "NRT",
+          "Tokyo Narita (NRT)",
+          "Narita, Chiba · far east",
+          35.76472,
+          140.38639,
+          "About 60 km east-northeast of central Tokyo in a straight line, out in Narita — a much longer ride in than Haneda. This deal doesn't name an airport, so both are pinned; check your booking."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ terminal depends on airline",
+        "sub": "This deal doesn't name the airline — check your booking",
+        "lounges": [
+          [
+            "Terminal 1: Air Canada Maple Leaf Lounge (International)",
+            "For Air Canada / Star Alliance departures. Star Alliance business class, Star Alliance Gold, or eligible Aeroplan cards. The T1 international Plaza Premium (Gate E77) is closed right now."
+          ],
+          [
+            "Terminal 3: Plaza Premium (Gate C32) & Air France–KLM Crown (Gate C33)",
+            "For other airlines' international departures. Priority Pass / DragonPass / paid entry at Plaza Premium; Crown Lounge for SkyTeam business and status or lounge passes when space allows."
+          ]
+        ],
+        "note": "Pearson's terminals aren't connected airside, so the operating airline on your ticket decides which lounges exist for you."
+      },
+      "back": {
+        "head": "Coming home · Tokyo, airport depends on booking",
+        "sub": "Haneda (HND) or Narita (NRT) — check your ticket",
+        "lounges": [
+          [
+            "Haneda HND, Terminal 3",
+            "ANA and JAL lounges for eligible business class and status; Sky Lounge South for Priority Pass, plus TIAT Lounge and the Amex Centurion Lounge for eligible cards."
+          ],
+          [
+            "Narita NRT, Terminal 1 or 2",
+            "ANA lounges in Terminal 1 and JAL Sakura lounges in Terminal 2 for eligible business class and status; IASS Superior lounges for eligible cards or paid entry. Your airline sets the terminal."
+          ]
+        ],
+        "note": "Haneda and Narita are about 60 km apart, with completely different lounge line-ups — confirm which airport (and terminal) your return leaves from before planning a lounge stop."
+      },
+      "sources": [
+        [
+          "Tokyo lounges",
+          "https://www.tokyo-airports.com/tokyo-airport-lounges/"
+        ]
+      ]
+    },
+    "nassau-454": {
+      "airports": [
+        [
+          "NAS",
+          "Nassau Airport (NAS)",
+          "Lynden Pindling Intl · west of Nassau",
+          25.0502,
+          -77.46598,
+          "About 13 km west of downtown Nassau and 10 km west of Cable Beach in a straight line. This is where you land; the lounge below is for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 3",
+        "sub": "Porter / Air Transat nonstop to Nassau",
+        "lounges": [
+          [
+            "Plaza Premium Lounge — near Gate C32",
+            "International departures. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "Air France–KLM Crown Lounge — near Gate C33",
+            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+          ]
+        ],
+        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
+      },
+      "back": {
+        "head": "Coming home · Nassau NAS, International & Domestic Departures",
+        "sub": "Porter / Air Transat nonstop to YYZ",
+        "lounges": [
+          [
+            "The Lignum Club at LPIA",
+            "Airside on the 2nd floor of the International & Domestic Departures Terminal, between the escalators and the food court. Priority Pass / LoungeKey / Diners Club, partner premium cabins, or paid entry; open daily 10:00 a.m.–9:30 p.m., 3-hour maximum stay."
+          ]
+        ],
+        "note": "Nassau splits departures by destination: the U.S. Departures terminal has its own lounge behind U.S. preclearance, and it isn't reachable on a flight to Toronto. The Lignum Club above is the one for Canada-bound flights — smart casual, no shorts or swimwear."
+      },
+      "sources": [
+        [
+          "Nassau lounges",
+          "https://www.airportsdata.net/airport-NAS-services/"
+        ]
+      ]
+    },
+    "puerto-vallarta-367": {
+      "airports": [
+        [
+          "PVR",
+          "Puerto Vallarta Airport (PVR)",
+          "Gustavo Díaz Ordaz Intl · north of Centro",
+          20.67705,
+          -105.25007,
+          "About 7.5 km north of Centro and 8.7 km from Playa Los Muertos in a straight line, on the way to the hotel zone and Nuevo Vallarta. This is where you land; the lounge below is for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 3",
+        "sub": "Flair nonstop to Puerto Vallarta",
+        "lounges": [
+          [
+            "Plaza Premium Lounge — near Gate C32",
+            "International departures. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "Air France–KLM Crown Lounge — near Gate C33",
+            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+          ]
+        ],
+        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
+      },
+      "back": {
+        "head": "Coming home · Puerto Vallarta PVR, international departures",
+        "sub": "Flair nonstop to YYZ",
+        "lounges": [
+          [
+            "VIP Lounge Puerto Vallarta International",
+            "Upper level of international departures, between Gates 10 and 12, after security and passport control. Priority Pass / LoungeKey / Diners Club, or a paid pass (listed around US$36 in November 2026); 3-hour maximum stay, hours roughly 10:00 a.m.–7:30 p.m. and vary by day."
+          ]
+        ],
+        "note": "PVR also has a domestic-side VIP Lounge in Concourse A and an arrivals lounge after immigration — neither is the one for your flight home. Head for the international-departures lounge by Gates 10–12, and check its hours against your departure."
+      },
+      "sources": [
+        [
+          "Puerto Vallarta lounges",
+          "https://flypvrairport.com/puerto-vallarta-airport-vip-lounges-access-and-price/"
+        ]
+      ]
+    },
+    "catania-720": {
+      "airports": [
+        [
+          "CTA",
+          "Catania Airport (CTA)",
+          "Fontanarossa · south of the city",
+          37.47054,
+          15.06637,
+          "About 4 km south of Piazza del Duomo in a straight line — one of the closest airports to its old town on this page — and about 13 km from Aci Trezza. This is where you land; the lounge below is for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 3",
+        "sub": "Delta / KLM / Air France, 1 stop to Catania",
+        "lounges": [
+          [
+            "Plaza Premium Lounge — near Gate C32",
+            "International departures. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "Air France–KLM Crown Lounge — near Gate C33",
+            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+          ]
+        ],
+        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight. The Air France–KLM Crown Lounge is the SkyTeam lounge in this terminal, so it is the natural fit for this deal if your cabin, status or lounge pass opens it."
+      },
+      "back": {
+        "head": "Coming home · Catania CTA, Terminal A",
+        "sub": "Delta / KLM / Air France, 1 stop to YYZ",
+        "lounges": [
+          [
+            "Angelo D'Arrigo VIP Lounge",
+            "Airside on floor 3 of Terminal A, opposite Gates 5 and 6 (formerly the Bellini VIP Lounge). Priority Pass / DragonPass / Amex Platinum, or paid entry; open daily about 5:00 a.m.–11:00 p.m."
+          ]
+        ],
+        "note": "Catania's other lounge, ITA Airways' Piazza Vincenzo Bellini, is landside before security and only admits eligible passengers on ITA Airways flights — it won't open for this Delta / KLM / Air France ticket, so plan on the Angelo D'Arrigo lounge instead."
+      },
+      "sources": [
+        [
+          "Catania lounges",
+          "https://www.loungedeal.com/airport-lounges/catania-fontanarossa"
+        ]
+      ]
+    }
+  },
+  "resortInfo": {
+    "puerto-plata-1459": {
+      "resort": [
+        "Senator Puerto Plata Hotel",
+        "Cofresí · west of Puerto Plata",
+        19.83352,
+        -70.77047,
+        "This is where you're staying — on the coast at Cofresí, about 9 km west-northwest of Puerto Plata's old town and 14 km from the Playa Dorada resort strip in a straight line. Ocean World is the closest pin, about 4 km east."
+      ],
+      "airport": [
+        "POP",
+        "Puerto Plata Airport (POP)",
+        "Gregorio Luperón Intl · east of the city",
+        19.75595,
+        -70.56199,
+        "You land here, about 24 km east-southeast of the resort in a straight line — past Puerto Plata and Playa Dorada. The transfer drives back west along the coast to Cofresí."
+      ]
+    },
+    "riviera-maya-1580": {
+      "resort": [
+        "Bahia Principe Explore Coba",
+        "Akumal · south of Playa del Carmen",
+        20.36342,
+        -87.33745,
+        "This is where you're staying — just south of Akumal Bay (about 4 km), roughly 40 km south of Playa del Carmen and 19 km northeast of the Tulum ruins in a straight line."
+      ],
+      "airport": [
+        "CUN",
+        "Cancún Airport (CUN)",
+        "Cancún · far north of the resort",
+        21.04243,
+        -86.87129,
+        "You land here, about 90 km northeast of the resort in a straight line. Transfers are included in this package, and the drive south passes Playa del Carmen on the way to Akumal."
+      ]
+    }
+  },
+  "areaColors": [
+    "#0e7c86",
+    "#d94f26",
+    "#9a6700"
+  ],
+  "areaOutlines": {
+    "Lisbon": [
+      [
+        "Baixa–Chiado — downtown",
+        "Downtown",
+        38.7105,
+        -9.14,
+        1000
+      ],
+      [
+        "Alfama",
+        "Alfama",
+        38.7115,
+        -9.127,
+        850
+      ],
+      [
+        "Belém",
+        "Belém",
+        38.6965,
+        -9.205,
+        1100
+      ]
+    ],
+    "Prague": [
+      [
+        "Old Town",
+        "Old Town",
+        50.0875,
+        14.4205,
+        800
+      ],
+      [
+        "Prague Castle & Malá Strana",
+        "Castle side",
+        50.089,
+        14.403,
+        900
+      ]
+    ],
+    "Zurich": [
+      [
+        "Altstadt — old town & downtown",
+        "Old town",
+        47.3715,
+        8.5425,
+        900
+      ],
+      [
+        "Lakefront & Bürkliplatz",
+        "Lakefront",
+        47.366,
+        8.5395,
+        850
+      ]
+    ],
+    "Stockholm": [
+      [
+        "Gamla Stan & downtown",
+        "Downtown",
+        59.33,
+        18.068,
+        1600
+      ],
+      [
+        "Djurgården museums",
+        "Djurgården",
+        59.328,
+        18.097,
+        1700
+      ]
+    ],
+    "Cardiff": [
+      [
+        "City centre",
+        "City centre",
+        51.481,
+        -3.1795,
+        950
+      ],
+      [
+        "Cardiff Bay",
+        "The Bay",
+        51.464,
+        -3.1655,
+        1000
+      ]
+    ],
+    "Bermuda": [
+      [
+        "Hamilton — downtown",
+        "Hamilton",
+        32.2945,
+        -64.783,
+        1050
+      ],
+      [
+        "South Shore beaches",
+        "South Shore",
+        32.253,
+        -64.821,
+        1400
+      ],
+      [
+        "St. George's old town",
+        "St. George's",
+        32.379,
+        -64.68,
+        1000
+      ]
+    ],
+    "Montego Bay": [
+      [
+        "Hip Strip & Doctor's Cave",
+        "Hip Strip",
+        18.488,
+        -77.925,
+        2200
+      ],
+      [
+        "Negril — Seven Mile Beach",
+        "Negril",
+        18.3,
+        -78.34,
+        3200
+      ]
+    ],
+    "Manta": [
+      [
+        "Malecón & downtown",
+        "Downtown",
+        -0.945,
+        -80.722,
+        2200
+      ],
+      [
+        "Santa Marianita beach",
+        "Santa Marianita",
+        -0.9832,
+        -80.8334,
+        2000
+      ]
+    ],
+    "Shanghai": [
+      [
+        "The Bund & Old City",
+        "The Bund",
+        31.234,
+        121.489,
+        1600
+      ],
+      [
+        "Lujiazui skyline",
+        "Lujiazui",
+        31.238,
+        121.5,
+        1200
+      ],
+      [
+        "Xintiandi",
+        "Xintiandi",
+        31.2219,
+        121.4705,
+        1200
+      ]
+    ],
+    "Tokyo": [
+      [
+        "Asakusa",
+        "Asakusa",
+        35.7148,
+        139.7967,
+        1400
+      ],
+      [
+        "Ueno",
+        "Ueno",
+        35.714,
+        139.773,
+        1300
+      ],
+      [
+        "Shibuya",
+        "Shibuya",
+        35.66,
+        139.7005,
+        1500
+      ]
+    ],
+    "Puerto Plata": [
+      [
+        "Old town & malecón",
+        "Old town",
+        19.798,
+        -70.694,
+        1300
+      ],
+      [
+        "Playa Dorada resorts",
+        "Playa Dorada",
+        19.7703,
+        -70.6532,
+        1600
+      ],
+      [
+        "Cofresí — your resort",
+        "Cofresí · resort",
+        19.8335,
+        -70.7705,
+        1300
+      ]
+    ],
+    "Riviera Maya": [
+      [
+        "Playa del Carmen — Quinta Avenida",
+        "Playa del Carmen",
+        20.626,
+        -87.074,
+        2400
+      ],
+      [
+        "Akumal & your resort",
+        "Akumal",
+        20.378,
+        -87.328,
+        2400
+      ],
+      [
+        "Tulum ruins & beach",
+        "Tulum",
+        20.215,
+        -87.433,
+        2500
+      ]
+    ],
+    "Nassau": [
+      [
+        "Downtown & Junkanoo Beach",
+        "Downtown",
+        25.0785,
+        -77.343,
+        1300
+      ],
+      [
+        "Cable Beach resorts",
+        "Cable Beach",
+        25.078,
+        -77.374,
+        1600
+      ],
+      [
+        "Paradise Island",
+        "Paradise Island",
+        25.083,
+        -77.322,
+        1400
+      ]
+    ],
+    "Puerto Vallarta": [
+      [
+        "Centro & the Malecón",
+        "Centro",
+        20.609,
+        -105.2335,
+        1100
+      ],
+      [
+        "Zona Romántica & Los Muertos",
+        "Zona Romántica",
+        20.601,
+        -105.2375,
+        1200
+      ],
+      [
+        "Marina & hotel zone",
+        "Hotel zone",
+        20.652,
+        -105.237,
+        2000
+      ]
+    ],
+    "Catania": [
+      [
+        "Centro storico — Duomo & market",
+        "Old town",
+        37.502,
+        15.0865,
+        900
+      ],
+      [
+        "Via Etnea & Villa Bellini",
+        "Via Etnea",
+        37.509,
+        15.0855,
+        1000
+      ],
+      [
+        "Aci Trezza coast",
+        "Aci Trezza",
+        37.5606,
+        15.1579,
+        1500
+      ]
+    ]
+  },
+  "cruiseRoutes": {
+    "Mediterranean cruise": {
+      "stops": [
+        [
+          "Barcelona",
+          41.36009,
+          2.18027
+        ],
+        [
+          "Cannes",
+          43.54909,
+          7.02698
+        ],
+        [
+          "Livorno (for Florence/Pisa)",
+          43.55291,
+          10.31998
+        ],
+        [
+          "Civitavecchia (for Rome)",
+          42.09686,
+          11.78981
+        ]
+      ],
+      "path": [
+        [
+          41.36009,
+          2.18027
+        ],
+        [
+          41.9,
+          3.6
+        ],
+        [
+          42.6,
+          5.2
+        ],
+        [
+          43.25,
+          6.55
+        ],
+        [
+          43.54909,
+          7.02698
+        ],
+        [
+          43.35,
+          8.3
+        ],
+        [
+          43.42,
+          9.6
+        ],
+        [
+          43.55291,
+          10.31998
+        ],
+        [
+          42.8,
+          10.6
+        ],
+        [
+          42.35,
+          10.95
+        ],
+        [
+          42.05,
+          11.45
+        ],
+        [
+          42.09686,
+          11.78981
+        ],
+        [
+          42.75,
+          10.55
+        ],
+        [
+          43.25,
+          9.7
+        ],
+        [
+          43.15,
+          8.2
+        ],
+        [
+          42.85,
+          6.7
+        ],
+        [
+          42.25,
+          4.7
+        ],
+        [
+          41.36009,
+          2.18027
+        ]
+      ]
+    },
+    "Western Caribbean cruise": {
+      "stops": [
+        [
+          "Tampa",
+          27.94555,
+          -82.44417
+        ],
+        [
+          "Cozumel",
+          20.47538,
+          -86.97431
+        ],
+        [
+          "Puerto Costa Maya",
+          18.73332,
+          -87.69271
+        ],
+        [
+          "George Town, Grand Cayman",
+          19.29644,
+          -81.38183
+        ]
+      ],
+      "path": [
+        [
+          27.94555,
+          -82.44417
+        ],
+        [
+          26.2,
+          -83.6
+        ],
+        [
+          24.2,
+          -84.9
+        ],
+        [
+          22.3,
+          -86.2
+        ],
+        [
+          21,
+          -86.85
+        ],
+        [
+          20.47538,
+          -86.97431
+        ],
+        [
+          20.05,
+          -86.88
+        ],
+        [
+          19.2,
+          -87.28
+        ],
+        [
+          18.78,
+          -87.55
+        ],
+        [
+          18.73332,
+          -87.69271
+        ],
+        [
+          18.9,
+          -86.2
+        ],
+        [
+          19.1,
+          -83.5
+        ],
+        [
+          19.29644,
+          -81.38183
+        ],
+        [
+          20.3,
+          -83.8
+        ],
+        [
+          21.6,
+          -85.6
+        ],
+        [
+          23.8,
+          -84.7
+        ],
+        [
+          26,
+          -83.4
+        ],
+        [
+          27.94555,
+          -82.44417
+        ]
+      ]
+    }
+  }
+}
