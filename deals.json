@@ -2,11 +2,119 @@
   "version": 1,
   "meta": {
     "lastChecked": "Dec 11, 2026",
-    "siteUpdated": "Dec 11, 2026 at 7:50 a.m. EST",
-    "siteUpdatedShort": "7:50 a.m. EST",
+    "siteUpdated": "Dec 11, 2026 at 9:43 a.m. EST",
+    "siteUpdatedShort": "9:43 a.m. EST",
     "source": "Extracted from the embedded snapshot in index.html, Dec 11, 2026. deals.json is now the live source of truth for deals; index.html keeps an embedded copy only as a fallback if this file cannot be fetched."
   },
   "deals": [
+    {
+      "dest": "Cardiff",
+      "sub": "Wales, United Kingdom",
+      "region": "Europe",
+      "type": "flight",
+      "heat": 3,
+      "price": "$199",
+      "priceNum": 199,
+      "priceSub": "one-way · CAD",
+      "route": [
+        "YYZ",
+        "CWL"
+      ],
+      "routeNote": "WestJet · nonstop",
+      "nonstop": true,
+      "dates": "May–Jun 2027",
+      "found": "Dec 11, 2026",
+      "foundSort": 20261211,
+      "status": "Live — checked Dec 11",
+      "statusCls": "fresh",
+      "why": "🔥🔥 Rare steal, one-way: $199 nonstop to the UK, 66% below the usual $577 for the leg. Two one-ways at this price would make a ~$398 roundtrip — well under the ~$450 Europe bar — but check both directions price the same before counting on it. WestJet's cheapest fares include a carry-on.",
+      "source": "https://www.lordofthewings.deals/deals/YYZ-cardiff-uk-199-0d7699",
+      "sourceName": "LordOfTheWings",
+      "lat": 51.48127,
+      "lng": -3.18072,
+      "shift": ""
+    },
+    {
+      "dest": "Cancun",
+      "sub": "Mexico",
+      "region": "Mexico",
+      "type": "flight",
+      "heat": 2,
+      "price": "$328",
+      "priceNum": 328,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "CUN"
+      ],
+      "routeNote": "Flair · nonstop",
+      "nonstop": true,
+      "dates": "Jan–Feb 2027",
+      "found": "Dec 11, 2026",
+      "foundSort": 20261211,
+      "status": "Listed Dec 11",
+      "statusCls": "fresh",
+      "why": "🔥 Good deal: $328 roundtrip nonstop to Cancun in January–February, under the ~$350 Mexico bar. The catch is Flair: only a small personal item is included, so add carry-on and checked bags before comparing — and Flair can drop routes, so have a backup plan.",
+      "source": "https://www.secretflying.com/posts/toronto-canada-cancun-mexico-357-cad-roundtrip/",
+      "sourceName": "Secret Flying",
+      "lat": 21.13245,
+      "lng": -86.84893,
+      "shift": ""
+    },
+    {
+      "dest": "Curaçao",
+      "sub": "Willemstad",
+      "region": "Caribbean",
+      "type": "flight",
+      "heat": 1,
+      "price": "$467",
+      "priceNum": 467,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "CUR"
+      ],
+      "routeNote": "Avianca · 1 stop in Bogotá",
+      "nonstop": false,
+      "dates": "Feb–Apr 2027",
+      "found": "Dec 11, 2026",
+      "foundSort": 20261211,
+      "status": "Listed Dec 11",
+      "statusCls": "fresh",
+      "why": "👍 Decent: $467 roundtrip to Curaçao via Bogotá, February–April 2027. Above the ~$350 Caribbean bar, but a solid price for a Dutch-Caribbean island that rarely sees sub-$500 fares from Toronto — check the Bogotá layover length before booking.",
+      "source": "https://www.secretflying.com/posts/toronto-canada-to-curacao-for-only-290-cad-roundtrip/",
+      "sourceName": "Secret Flying",
+      "lat": 12.10363,
+      "lng": -68.9327,
+      "shift": ""
+    },
+    {
+      "dest": "St. Martin",
+      "sub": "Philipsburg, Sint Maarten",
+      "region": "Caribbean",
+      "type": "flight",
+      "heat": 2,
+      "price": "$402",
+      "priceNum": 402,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "SXM"
+      ],
+      "routeNote": "WestJet · nonstop",
+      "nonstop": true,
+      "dates": "Jan–Feb 2027",
+      "found": "Dec 11, 2026",
+      "foundSort": 20261211,
+      "status": "Listed Dec 11",
+      "statusCls": "fresh",
+      "why": "🔥 Good deal: $402 roundtrip nonstop to St. Martin on WestJet, January–February 2027. Just above the ~$350 Caribbean bar, but nonstop in peak season on a full-service carrier — and one island gives you two countries, French and Dutch, in a single trip.",
+      "source": "https://www.secretflying.com/posts/toronto-canada-to-st-martin-for-only-403-cad-roundtrip/",
+      "sourceName": "Secret Flying",
+      "lat": 18.02547,
+      "lng": -63.04459,
+      "shift": ""
+    },
     {
       "dest": "Lisbon",
       "sub": "Portugal",
@@ -775,6 +883,63 @@
         "Malecón sculptures and ice cream — an easy evening wander with little legs"
       ],
       "note": "This is Flair, so only a small personal item is included — carry-on and checked bags cost extra and can change the math fast, especially with baby gear. The examples are December 2026 dates (Dec 6–13, 6–17, 6–19, 6–20 and 13–22), so check availability before planning around them."
+    },
+    "Cancun": {
+      "vibe": "White-sand beaches, turquoise water and a buzzing hotel zone — plus Maya ruins and cenotes a short day trip away. Easy, warm, built for a winter escape.",
+      "food": [
+        "Tacos al pastor and fresh ceviche — cheap, everywhere, best from small stalls",
+        "Mercado 28 — downtown market for tacos, souvenirs and local prices",
+        "Seafood on the beach — grilled fish and shrimp with your feet in the sand"
+      ],
+      "fun": [
+        "Hotel-zone beaches — wide sand, big waves, free public access",
+        "Isla Mujeres by ferry — calmer water, golf carts, a slower pace",
+        "Chichén Itzá day trip — one of the New7Wonders, about 2.5 hours away"
+      ],
+      "kids": [
+        "Isla Mujeres — shallow, calm water on the north beach, easy ferry ride",
+        "Interactive Aquarium Cancun — sharks, rays and touch tanks in the hotel zone",
+        "A cenote swim — gentle clear water, fish, and shade for a hot afternoon"
+      ],
+      "note": "January–February is peak season: book hotels early, and remember Flair's fare covers only a personal item — budget for bags."
+    },
+    "Curaçao": {
+      "vibe": "A Dutch-Caribbean island of pastel waterfront houses, hidden coves and some of the clearest snorkelling in the Caribbean. Sleepy, colourful, very swimmable.",
+      "food": [
+        "Keshi yena — baked Gouda stuffed with spiced chicken, the island classic",
+        "Fresh fish and lionfish — caught that morning, grilled simply",
+        "Punda's floating market — Venezuelan boats selling fruit right on the water"
+      ],
+      "fun": [
+        "Punda and Otrobanda — the pastel waterfront, crossed by the floating Queen Emma Bridge",
+        "Mambo Beach — the lively strip of beach bars and restaurants",
+        "Snorkelling at Tugboat Beach or the west coast — turtles, coral, clear water"
+      ],
+      "kids": [
+        "Curaçao Sea Aquarium — dolphins, sea lions and a touch tank",
+        "Mambo Beach — calm water, shade and food steps away",
+        "Christoffel Park — easy trails and island views, best for older kids"
+      ],
+      "note": "The flight stops in Bogotá both ways — check the layover before booking. US dollars are widely accepted alongside the guilder."
+    },
+    "St. Martin": {
+      "vibe": "One small island, two countries: French cafés and bakeries on one side, Dutch beach bars and casinos on the other — with the famous low-flying planes over Maho Beach.",
+      "food": [
+        "French bakeries in Marigot — croissants and coffee, very France",
+        "Lolo's in Grand Case — open-air barbecue shacks, the island's foodie capital",
+        "Johnny cakes and saltfish — the Dutch-side breakfast"
+      ],
+      "fun": [
+        "Maho Beach — watch jets land right over your head at the runway's end",
+        "Orient Bay — the island's long, lively beach, French side",
+        "Marigot market — Wednesday and Saturday mornings, spices, rum and crafts"
+      ],
+      "kids": [
+        "Maho Beach plane-watching — loud, thrilling, free (bring ear protection for little ones)",
+        "Butterfly Farm — walk among hundreds of butterflies",
+        "Calm water at Grand Case or Orient Bay for paddling"
+      ],
+      "note": "January–February is peak season. Maho Beach jet blast is powerful — stay behind the fence and hold small children close."
     }
   },
   "photos": {
@@ -1675,6 +1840,76 @@
         -105.271,
         "Water slides and a lazy river north of the airport — the big-kid day out if the beach isn't enough."
       ]
+    ],
+    "Cancun": [
+      [
+        "Playa Pescador",
+        "beach",
+        "Hotel Zone",
+        21.15565,
+        -86.82231,
+        "A hotel-zone beach with soft sand and big waves — free public access off Blvd Kukulcán."
+      ],
+      [
+        "Isla Mujeres",
+        "sight",
+        "Day trip",
+        21.22357,
+        -86.72686,
+        "A short ferry ride to calmer water, golf carts and a slower pace — the north beach is best for little swimmers."
+      ],
+      [
+        "Mercado 28",
+        "food",
+        "Downtown",
+        21.16109,
+        -86.8334,
+        "Downtown market for tacos, souvenirs and local prices — a world away from the hotel zone."
+      ]
+    ],
+    "Curaçao": [
+      [
+        "Mambo Beach",
+        "beach",
+        "Mambo",
+        12.08821,
+        -68.89841,
+        "The lively beach strip east of Willemstad — beach bars, restaurants and calm swimming."
+      ],
+      [
+        "Punda",
+        "sight",
+        "Willemstad",
+        12.10996,
+        -68.93478,
+        "The pastel waterfront quarter — cross the floating Queen Emma Bridge to Otrobanda."
+      ]
+    ],
+    "St. Martin": [
+      [
+        "Maho Beach",
+        "beach",
+        "Simpson Bay",
+        18.03888,
+        -63.12031,
+        "Jets land right over your head at the runway's end — thrilling, loud, and free."
+      ],
+      [
+        "Orient Bay",
+        "beach",
+        "French side",
+        18.08289,
+        -63.01828,
+        "The island's long, lively beach — restaurants, rentals and calm-ish water."
+      ],
+      [
+        "Marigot",
+        "sight",
+        "French side",
+        18.07438,
+        -63.07819,
+        "The French capital: market mornings, bakeries and a fort on the hill."
+      ]
     ]
   },
   "spotCats": {
@@ -2343,6 +2578,186 @@
         [
           "Puerto Vallarta lounges",
           "https://flypvrairport.com/puerto-vallarta-airport-vip-lounges-access-and-price/"
+        ]
+      ]
+    },
+    "cardiff-199": {
+      "airports": [
+        [
+          "CWL",
+          "Cardiff Airport (CWL)",
+          "Rhoose · southwest of Cardiff",
+          51.39917,
+          -3.33967,
+          "About 14 km southwest of Cardiff Castle in a straight line, out by Rhoose and Barry — farther from the Bay spots than it looks. This is where you land; the lounge below is for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 3",
+        "sub": "WestJet nonstop to Cardiff — $199 one-way leg",
+        "lounges": [
+          [
+            "Plaza Premium Lounge — near Gate C32",
+            "International departures. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "Air France–KLM Crown Lounge — near Gate C33",
+            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+          ]
+        ],
+        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
+      },
+      "back": {
+        "head": "Coming home · Cardiff CWL",
+        "sub": "WestJet nonstop to YYZ",
+        "lounges": [
+          [
+            "51° Executive Lounge",
+            "The airport's only lounge: airside after duty-free, opposite WHSmith. Pre-book or pay for entry; DragonPass when space allows. Priority Pass doesn't open it — members get a dining credit at Y Castell restaurant instead."
+          ]
+        ],
+        "note": "Hours are seasonal and it closes at 6 p.m., so check it against your departure time before counting on it."
+      },
+      "sources": [
+        [
+          "Cardiff lounge",
+          "https://www.airportsdata.net/airport-CWL-services/"
+        ]
+      ]
+    },
+    "cancun-328": {
+      "airports": [
+        [
+          "CUN",
+          "Cancun Airport (CUN)",
+          "Cancún Intl · south of the Hotel Zone",
+          21.04096,
+          -86.87488,
+          "About 11 km south of downtown Cancun in a straight line — the Hotel Zone is closest. This is where you land; the lounges below are for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 3",
+        "sub": "Flair nonstop to Cancun",
+        "lounges": [
+          [
+            "Plaza Premium Lounge — near Gate C32",
+            "International departures. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "Air France–KLM Crown Lounge — near Gate C33",
+            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+          ]
+        ],
+        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
+      },
+      "back": {
+        "head": "Coming home · Cancun CUN, Terminal 3",
+        "sub": "Flair nonstop to YYZ",
+        "lounges": [
+          [
+            "Mera Business Lounge — near Gate C17",
+            "Airside, upper level past security. DragonPass, Visa Airport Companion, Amex Platinum, or a paid pass (about US$45 online); roughly 06:30 a.m.–9:30 p.m., 3-hour cap."
+          ],
+          [
+            "The Lounge — Terminal 3 check-in hall",
+            "Priority Pass / LoungeKey / Diners Club, but it is BEFORE security, landside — use it before you go through, not after. Open 24 hours, international flights only."
+          ]
+        ],
+        "note": "Flair's Cancun flights use Terminal 3, which handles Canada/US/Europe flights — but check your ticket: if your return leaves from a different terminal, the lounges above don't apply, and the terminals aren't connected airside."
+      },
+      "sources": [
+        [
+          "Cancun airport lounges",
+          "https://www.ttandmore.com/blog/cancun-airport-lounges-food-by-terminal-2026/"
+        ]
+      ]
+    },
+    "curacao-467": {
+      "airports": [
+        [
+          "CUR",
+          "Curaçao Airport (CUR)",
+          "Hato Intl · northwest of Willemstad",
+          12.1847,
+          -68.95695,
+          "About 9 km northwest of downtown Willemstad in a straight line. This is where you land; the lounge below is for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 1",
+        "sub": "Avianca to Bogotá, then Curaçao",
+        "lounges": [
+          [
+            "Air Canada Maple Leaf Lounge (International)",
+            "Level 3, Node F, by the E gates. Star Alliance business class, Star Alliance Gold, or eligible Aeroplan cards — not Priority Pass."
+          ],
+          [
+            "Plaza Premium, Gate E77 — closed right now",
+            "Terminal 1's international Plaza Premium is closed in this snapshot, so the E-gate area has no Priority Pass or paid-entry lounge. Pearson points people to the T1 domestic Plaza Premium near Gate D20 instead: enter through domestic security, then allow about 15 minutes to walk to the E gates — decide before security, because you can't go back."
+          ]
+        ],
+        "note": "Terminal 1 splits into sealed domestic, international and U.S. zones, so only the lounges above are in play for this departure."
+      },
+      "back": {
+        "head": "Coming home · Curaçao CUR",
+        "sub": "Avianca to YYZ via Bogotá",
+        "lounges": [
+          [
+            "CUR VIP Lounge — opposite Gate 4",
+            "The airport's only lounge: airside after passport control and security, through duty-free. Priority Pass / LoungeKey / DragonPass / Diners Club, or a day pass (US$55–63 depending on time of day); open daily 08:30 a.m.–8:30 p.m., 3-hour maximum stay, children under 3 free."
+          ]
+        ],
+        "note": "The departures area is being expanded into early 2027, so allow extra time and expect some construction around the shops."
+      },
+      "sources": [
+        [
+          "Curaçao airport departures",
+          "https://curacaoairportcars.com/curacao-airport-departures"
+        ]
+      ]
+    },
+    "st-martin-402": {
+      "airports": [
+        [
+          "SXM",
+          "St. Martin Airport (SXM)",
+          "Princess Juliana Intl · west of Philipsburg",
+          18.04452,
+          -63.11358,
+          "About 8 km west of downtown Philipsburg in a straight line, right by Maho Beach. This is where you land; the lounge below is for flying home."
+        ]
+      ],
+      "out": {
+        "head": "Leaving Toronto · YYZ Terminal 3",
+        "sub": "WestJet nonstop to St. Martin",
+        "lounges": [
+          [
+            "Plaza Premium Lounge — near Gate C32",
+            "International departures. Priority Pass / DragonPass / paid entry."
+          ],
+          [
+            "Air France–KLM Crown Lounge — near Gate C33",
+            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
+          ]
+        ],
+        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
+      },
+      "back": {
+        "head": "Coming home · St. Martin SXM",
+        "sub": "WestJet nonstop to YYZ",
+        "lounges": [
+          [
+            "Princess Sky Lounge — Concourse D, Level 2",
+            "Airside after security, near the A gates. Priority Pass / LoungeKey, or a walk-in pass around US$60 (children under 16 about US$45); hours vary by source — Priority Pass lists 07:00 a.m.–6:00 p.m., the airport lists 06:30 a.m.–7:00 p.m. — 3-hour maximum stay, one complimentary alcoholic drink."
+          ]
+        ],
+        "note": "Hours are inconsistent across sources, so check the Priority Pass app on the day — and plan on the earlier close."
+      },
+      "sources": [
+        [
+          "St. Maarten airport lounges",
+          "https://airporttransportation.com/airports/sxm/"
         ]
       ]
     }
