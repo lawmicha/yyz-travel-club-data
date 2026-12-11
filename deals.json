@@ -2,8 +2,8 @@
   "version": 1,
   "meta": {
     "lastChecked": "Dec 11, 2026",
-    "siteUpdated": "Dec 11, 2026 at 4:22 p.m. EST",
-    "siteUpdatedShort": "4:22 p.m. EST",
+    "siteUpdated": "Dec 11, 2026 at 4:47 p.m. EST",
+    "siteUpdatedShort": "4:47 p.m. EST",
     "source": "Extracted from the embedded snapshot in index.html, Dec 11, 2026. deals.json is now the live source of truth for deals; index.html keeps an embedded copy only as a fallback if this file cannot be fetched."
   },
   "deals": [
@@ -59,7 +59,11 @@
       "sourceName": "Secret Flying",
       "lat": 21.13245,
       "lng": -86.84893,
-      "shift": ""
+      "shift": "",
+      "verifiedPrice": "$359",
+      "verifiedAt": "Dec 11, 2026 4:47 p.m. EST",
+      "verifiedMethod": "secondary-source",
+      "verifiedSource": "Farenair + AirRouteFinder, Dec 11, 2026 — Flair nonstop Jan 15–22, 2027; deal price $328 not observed, +$31"
     },
     {
       "dest": "Curaçao",
@@ -214,7 +218,11 @@
       "source": "https://yyzdeals.com/toronto-to-montego-bay-jamaica-483-roundtrip",
       "lat": 18.49736,
       "lng": -77.91629,
-      "shift": ""
+      "shift": "",
+      "verifiedPrice": "$322",
+      "verifiedAt": "Dec 11, 2026 4:47 p.m. EST",
+      "verifiedMethod": "secondary-source",
+      "verifiedSource": "Flair booking flow, Oct 8, 2026, Jan 15–22 exact; corroborated by Leavefrom CA$342 Jan 18–24, checked Dec 10–11 — base fare, personal item only, bags extra"
     },
     {
       "dest": "Manta",
@@ -267,7 +275,11 @@
       "sourceName": "Axel",
       "lat": 31.25516,
       "lng": 121.4747,
-      "shift": ""
+      "shift": "",
+      "verifiedPrice": "US$1,065",
+      "verifiedAt": "Dec 11, 2026 4:47 p.m. EST",
+      "verifiedMethod": "secondary-source",
+      "verifiedSource": "helloaxel, Dec 11, 2026 — Air China + China Eastern, Jan 5–9, 2027 exact; Axel-exclusive price"
     },
     {
       "dest": "Tokyo",
@@ -321,7 +333,11 @@
       "sourceName": "Boarding Pass Travel",
       "lat": 19.83352,
       "lng": -70.77047,
-      "shift": ""
+      "shift": "",
+      "verifiedPrice": "$1,459",
+      "verifiedAt": "Dec 11, 2026 4:47 p.m. EST",
+      "verifiedMethod": "secondary-source",
+      "verifiedSource": "Boarding Pass Travel / Air Canada Vacations, Dec 9, 2026, crawled Dec 11 — Senator Puerto Plata, Dec 14–21, 2026, book by Dec 14"
     },
     {
       "dest": "Riviera Maya",
@@ -348,7 +364,11 @@
       "sourceName": "SuperAli Travel",
       "lat": 20.36342,
       "lng": -87.33745,
-      "shift": ""
+      "shift": "",
+      "verifiedPrice": "$1,580",
+      "verifiedAt": "Dec 11, 2026 4:47 p.m. EST",
+      "verifiedMethod": "secondary-source",
+      "verifiedSource": "SuperAli Travel, updated Dec 2, 2026, crawled Dec 11 — Bahia Principe Explore Coba, Jan 11–18 exact; $992 base + $588 taxes"
     },
     {
       "dest": "Mediterranean cruise",
@@ -375,7 +395,11 @@
       "sourceName": "Travel With Paarunga",
       "lat": 41.38804,
       "lng": 2.17001,
-      "shift": ""
+      "shift": "",
+      "verifiedPrice": "$1,999",
+      "verifiedAt": "Dec 11, 2026 4:47 p.m. EST",
+      "verifiedMethod": "secondary-source",
+      "verifiedSource": "Travelzoo, Nov 25, 2026, crawled Dec 11 — 9-night package incl. flights + hotels; Jan 12 date from Paarunga summary, not named in Travelzoo text; port taxes $189 extra per Paarunga"
     },
     {
       "dest": "Western Caribbean cruise",
