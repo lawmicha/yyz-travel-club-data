@@ -1,9 +1,9 @@
 {
   "version": 1,
   "meta": {
-    "lastChecked": "Dec 10, 2026",
-    "siteUpdated": "Dec 10, 2026 at 11:32 p.m. EST",
-    "siteUpdatedShort": "11:32 p.m. EST",
+    "lastChecked": "Dec 11, 2026",
+    "siteUpdated": "Dec 11, 2026 at 7:50 a.m. EST",
+    "siteUpdatedShort": "7:50 a.m. EST",
     "source": "Extracted from the embedded snapshot in index.html, Dec 11, 2026. deals.json is now the live source of truth for deals; index.html keeps an embedded copy only as a fallback if this file cannot be fetched."
   },
   "deals": [
@@ -452,33 +452,6 @@
       "lat": 20.60956,
       "lng": -105.23466,
       "shift": ""
-    },
-    {
-      "dest": "Catania",
-      "sub": "Sicily, Italy",
-      "region": "Europe",
-      "type": "flight",
-      "heat": 2,
-      "price": "$720",
-      "priceNum": 720,
-      "priceSub": "roundtrip · CAD",
-      "route": [
-        "YYZ",
-        "CTA"
-      ],
-      "routeNote": "Delta / KLM / Air France · 1 stop each way",
-      "nonstop": false,
-      "dates": "Dec 7–14, 2026",
-      "found": "Nov 25, 2026",
-      "foundSort": 20261125,
-      "status": "December dates — check fast",
-      "statusCls": "older",
-      "why": "Above the ~$450 Europe bar, but Sicily is a different route: the source puts $720 at 74% below the typical high for Toronto–Catania, with 1 stop each way and about 14.6 hours outbound. December dates in this snapshot.",
-      "source": "https://www.outboundyyz.com/p/miami-from-402-11-more-deals-from-yyz",
-      "sourceName": "Outbound YYZ",
-      "lat": 37.50242,
-      "lng": 15.08721,
-      "shift": "shift-r"
     }
   ],
   "heat": [
@@ -802,25 +775,6 @@
         "Malecón sculptures and ice cream — an easy evening wander with little legs"
       ],
       "note": "This is Flair, so only a small personal item is included — carry-on and checked bags cost extra and can change the math fast, especially with baby gear. The examples are December 2026 dates (Dec 6–13, 6–17, 6–19, 6–20 and 13–22), so check availability before planning around them."
-    },
-    "Catania": {
-      "vibe": "Sicily's second city, built from black lava stone under Mount Etna — baroque squares, a shouting fish market, granita for breakfast and the volcano smoking on the horizon.",
-      "food": [
-        "Arancini — Catania's are cone-shaped; try ragù and pistachio versions",
-        "Pasta alla Norma — eggplant, tomato and salted ricotta, the city's signature dish",
-        "Granita with brioche — almond or pistachio, eaten for breakfast like a local"
-      ],
-      "fun": [
-        "Piazza del Duomo — the lava-stone elephant fountain and cathedral, then coffee in the square",
-        "Mount Etna day trip — cable car and craters on Europe's most active volcano (weather permitting)",
-        "Aci Trezza or Taormina — lava-islet fishing village nearby, or the famous hill town by train"
-      ],
-      "kids": [
-        "Granita and gelato stops — very motivating sightseeing fuel",
-        "Orto Botanico — shady botanical garden paths and giant succulents",
-        "Etna's cable car — a volcano is a hard day trip to beat (pack warm layers)"
-      ],
-      "note": "The example is Dec 7–14, 2026 with 1 stop each way and about 14.6 hours outbound — a long travel day, and the connecting city depends on the airline (Delta, KLM or Air France). December in Catania is mild, but Etna is cold and windy and the sea is chilly for swimming."
     }
   },
   "photos": {
@@ -919,12 +873,6 @@
       "hero": "Los Muertos pier at sunset",
       "food": "Al pastor carved off the spit",
       "fun": "Playa Los Muertos, Zona Romántica"
-    },
-    "Catania": {
-      "slug": "catania",
-      "hero": "Catania under Mount Etna",
-      "food": "Arancini, Catania style",
-      "fun": "Piazza del Duomo and the elephant fountain"
     }
   },
   "spots": {
@@ -1727,56 +1675,6 @@
         -105.271,
         "Water slides and a lazy river north of the airport — the big-kid day out if the beach isn't enough."
       ]
-    ],
-    "Catania": [
-      [
-        "Piazza del Duomo",
-        "sight",
-        "Centro storico",
-        37.50242,
-        15.08721,
-        "The main square: the lava-stone elephant fountain, the cathedral and café tables. Start here."
-      ],
-      [
-        "La Pescheria fish market",
-        "food",
-        "Centro storico",
-        37.5018,
-        15.08693,
-        "Catania's raucous morning fish market behind the Duomo — swordfish, octopus and shouting vendors. Go before lunch."
-      ],
-      [
-        "Castello Ursino",
-        "sight",
-        "Centro storico",
-        37.49687,
-        15.085,
-        "A 13th-century lava-stone castle that once stood on the shore — now a museum in the old town."
-      ],
-      [
-        "Pasticceria Savia",
-        "food",
-        "Via Etnea",
-        37.5109,
-        15.08556,
-        "Catania's classic pastry stop on Via Etnea — arancini, granita with brioche and cannoli."
-      ],
-      [
-        "Orto Botanico",
-        "kids",
-        "Via Etnea",
-        37.51579,
-        15.08398,
-        "The university botanical garden: shady paths, giant succulents and a calm break from the lava-stone streets."
-      ],
-      [
-        "Aci Trezza",
-        "beach",
-        "Aci Trezza",
-        37.56059,
-        15.15794,
-        "A fishing village north of the city with black-lava Cyclops islets offshore — seafood lunch and a swim."
-      ]
     ]
   },
   "spotCats": {
@@ -2447,50 +2345,6 @@
           "https://flypvrairport.com/puerto-vallarta-airport-vip-lounges-access-and-price/"
         ]
       ]
-    },
-    "catania-720": {
-      "airports": [
-        [
-          "CTA",
-          "Catania Airport (CTA)",
-          "Fontanarossa · south of the city",
-          37.47054,
-          15.06637,
-          "About 4 km south of Piazza del Duomo in a straight line — one of the closest airports to its old town on this page — and about 13 km from Aci Trezza. This is where you land; the lounge below is for flying home."
-        ]
-      ],
-      "out": {
-        "head": "Leaving Toronto · YYZ Terminal 3",
-        "sub": "Delta / KLM / Air France, 1 stop to Catania",
-        "lounges": [
-          [
-            "Plaza Premium Lounge — near Gate C32",
-            "International departures. Priority Pass / DragonPass / paid entry."
-          ],
-          [
-            "Air France–KLM Crown Lounge — near Gate C33",
-            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
-          ]
-        ],
-        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight. The Air France–KLM Crown Lounge is the SkyTeam lounge in this terminal, so it is the natural fit for this deal if your cabin, status or lounge pass opens it."
-      },
-      "back": {
-        "head": "Coming home · Catania CTA, Terminal A",
-        "sub": "Delta / KLM / Air France, 1 stop to YYZ",
-        "lounges": [
-          [
-            "Angelo D'Arrigo VIP Lounge",
-            "Airside on floor 3 of Terminal A, opposite Gates 5 and 6 (formerly the Bellini VIP Lounge). Priority Pass / DragonPass / Amex Platinum, or paid entry; open daily about 5:00 a.m.–11:00 p.m."
-          ]
-        ],
-        "note": "Catania's other lounge, ITA Airways' Piazza Vincenzo Bellini, is landside before security and only admits eligible passengers on ITA Airways flights — it won't open for this Delta / KLM / Air France ticket, so plan on the Angelo D'Arrigo lounge instead."
-      },
-      "sources": [
-        [
-          "Catania lounges",
-          "https://www.loungedeal.com/airport-lounges/catania-fontanarossa"
-        ]
-      ]
     }
   },
   "resortInfo": {
@@ -2813,29 +2667,6 @@
         20.652,
         -105.237,
         2000
-      ]
-    ],
-    "Catania": [
-      [
-        "Centro storico — Duomo & market",
-        "Old town",
-        37.502,
-        15.0865,
-        900
-      ],
-      [
-        "Via Etnea & Villa Bellini",
-        "Via Etnea",
-        37.509,
-        15.0855,
-        1000
-      ],
-      [
-        "Aci Trezza coast",
-        "Aci Trezza",
-        37.5606,
-        15.1579,
-        1500
       ]
     ]
   },
