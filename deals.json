@@ -1,9 +1,9 @@
 {
   "version": 1,
   "meta": {
-    "lastChecked": "Dec 11, 2026",
-    "siteUpdated": "Dec 11, 2026 at 4:50 p.m. EST",
-    "siteUpdatedShort": "4:50 p.m. EST",
+    "lastChecked": "Dec 12, 2026",
+    "siteUpdated": "Dec 12, 2026 at 3:48 a.m. EST",
+    "siteUpdatedShort": "3:48 a.m. EST",
     "source": "Extracted from the embedded snapshot in index.html, Dec 11, 2026. deals.json is now the live source of truth for deals; index.html keeps an embedded copy only as a fallback if this file cannot be fetched."
   },
   "deals": [
@@ -165,31 +165,6 @@
       "lat": 38.72633,
       "lng": -9.14951,
       "shift": "shift-r"
-    },
-    {
-      "dest": "Bermuda",
-      "sub": "Hamilton",
-      "region": "Caribbean",
-      "type": "flight",
-      "price": "$374",
-      "priceNum": 374,
-      "priceSub": "roundtrip · CAD",
-      "route": [
-        "YYZ",
-        "BDA"
-      ],
-      "routeNote": "BermudAir · nonstop",
-      "nonstop": true,
-      "dates": "Mar–Apr 2027",
-      "found": "Nov 18, 2026",
-      "foundSort": 20261118,
-      "status": "Older — check first",
-      "statusCls": "older",
-      "why": "About 30–35% cheaper than the typical best price on the route, nonstop, carry-on included. The source notes Air Canada's cheapest on the same route was $620.",
-      "source": "https://yyzdeals.com/toronto-to-bermuda-374-roundtrip",
-      "lat": 32.29362,
-      "lng": -64.78414,
-      "shift": ""
     },
     {
       "dest": "Montego Bay",
@@ -507,25 +482,6 @@
       ],
       "note": "May–June is some of Wales' driest weather, but pack a rain layer anyway. The train to the Valleys or coast makes easy day trips."
     },
-    "Bermuda": {
-      "vibe": "Pink-sand beaches, pastel houses and turquoise water, with a polished, quiet feel. Small enough to see a lot in a few days.",
-      "food": [
-        "Bermuda fish sandwich — fried fish on raisin bread, a local legend",
-        "Fish chowder — dark, peppery, with sherry peppers and rum",
-        "Rum swizzle — the island's signature cocktail"
-      ],
-      "fun": [
-        "Horseshoe Bay — the famous pink-sand beach",
-        "Crystal Caves — underground lakes and formations",
-        "St. George's — a UNESCO-listed old town of lanes and forts"
-      ],
-      "kids": [
-        "Bermuda Aquarium, Museum & Zoo — compact and very doable",
-        "Shelly Bay and Clearwater Beach — calm, shallow water for little swimmers",
-        "Glass-bottom boat tours — reefs and shipwrecks without getting wet"
-      ],
-      "note": "Bermuda is expensive for food and lodging, and visitors can't rent cars — buses, ferries and scooters are how you get around."
-    },
     "Montego Bay": {
       "vibe": "Jamaica's classic resort coast — warm sea, jerk smoke in the air, reggae drifting from beach bars. Easy, sunny, unhurried.",
       "food": [
@@ -774,12 +730,6 @@
       "food": "Welsh cakes at the market",
       "fun": "Cardiff Bay waterfront"
     },
-    "Bermuda": {
-      "slug": "bermuda",
-      "hero": "Pink sand at Horseshoe Bay",
-      "food": "Bermuda fish sandwich",
-      "fun": "Crystal Caves underground lake"
-    },
     "Montego Bay": {
       "slug": "montego",
       "hero": "Jamaica's turquoise coast",
@@ -984,56 +934,6 @@
         51.48668,
         -3.27309,
         "Historic Welsh buildings rebuilt in parkland — and entry is free."
-      ]
-    ],
-    "Bermuda": [
-      [
-        "Horseshoe Bay",
-        "beach",
-        "Southampton",
-        32.25152,
-        -64.82203,
-        "The famous pink-sand beach, with turquoise water and rock coves to explore."
-      ],
-      [
-        "Art Mel's Spicy Dicy",
-        "food",
-        "Hamilton",
-        32.30419,
-        -64.77872,
-        "Home of the Bermuda fish sandwich — fried fish on raisin bread, a local legend."
-      ],
-      [
-        "Aquarium, Museum & Zoo",
-        "kids",
-        "Flatts Village",
-        32.32356,
-        -64.73755,
-        "Compact and very doable with kids: reef fish, seals and island wildlife."
-      ],
-      [
-        "Shelly Bay",
-        "beach",
-        "Hamilton Parish",
-        32.33286,
-        -64.73932,
-        "Calm, shallow water — the gentle beach pick for little swimmers."
-      ],
-      [
-        "Crystal & Fantasy Caves",
-        "nature",
-        "Hamilton Parish",
-        32.34955,
-        -64.71341,
-        "Underground lakes and formations you cross on floating walkways."
-      ],
-      [
-        "St. Peter's Church",
-        "sight",
-        "St. George's",
-        32.37848,
-        -64.68834,
-        "In the UNESCO-listed old town of lanes and forts at the island's east end."
       ]
     ],
     "Montego Bay": [
@@ -1710,50 +1610,6 @@
         ]
       ]
     },
-    "bermuda-374": {
-      "airports": [
-        [
-          "BDA",
-          "Bermuda Airport (BDA)",
-          "L.F. Wade · St. George's end",
-          32.35983,
-          -64.70204,
-          "About 11 km northeast of Hamilton in a straight line, at the St. George's end of the island — closer to Crystal Caves than to Horseshoe Bay. This is where you land; the lounge below is for flying home."
-        ]
-      ],
-      "out": {
-        "head": "Leaving Toronto · YYZ Terminal 3",
-        "sub": "BermudAir nonstop to Bermuda",
-        "lounges": [
-          [
-            "Plaza Premium Lounge — near Gate C32",
-            "International departures. Priority Pass / DragonPass / paid entry."
-          ],
-          [
-            "Air France–KLM Crown Lounge — near Gate C33",
-            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
-          ]
-        ],
-        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
-      },
-      "back": {
-        "head": "Coming home · Bermuda BDA, International Departures",
-        "sub": "BermudAir nonstop to YYZ",
-        "lounges": [
-          [
-            "Primeclass Lounge — International",
-            "International Departures hall. Priority Pass / LoungeKey / DragonPass, or a paid pass; BermudAir business class passengers are included."
-          ]
-        ],
-        "note": "Bermuda has two Primeclass lounges in sealed halls: one for U.S. preclearance flights, one for international flights like yours to Toronto. You can only reach the International one."
-      },
-      "sources": [
-        [
-          "Bermuda lounge",
-          "https://bermudaairport.com/at-the-airport/amenities/primeclass-lounge-international/"
-        ]
-      ]
-    },
     "montego-bay-343": {
       "airports": [
         [
@@ -2265,29 +2121,6 @@
         "The Bay",
         51.464,
         -3.1655,
-        1000
-      ]
-    ],
-    "Bermuda": [
-      [
-        "Hamilton — downtown",
-        "Hamilton",
-        32.2945,
-        -64.783,
-        1050
-      ],
-      [
-        "South Shore beaches",
-        "South Shore",
-        32.253,
-        -64.821,
-        1400
-      ],
-      [
-        "St. George's old town",
-        "St. George's",
-        32.379,
-        -64.68,
         1000
       ]
     ],
