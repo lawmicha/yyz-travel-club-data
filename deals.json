@@ -2,8 +2,8 @@
   "version": 1,
   "meta": {
     "lastChecked": "Dec 12, 2026",
-    "siteUpdated": "Dec 12, 2026 at 3:48 a.m. EST",
-    "siteUpdatedShort": "3:48 a.m. EST",
+    "siteUpdated": "Dec 12, 2026 at 6:05 a.m. EST",
+    "siteUpdatedShort": "6:05 a.m. EST",
     "source": "Extracted from the embedded snapshot in index.html, Dec 11, 2026. deals.json is now the live source of truth for deals; index.html keeps an embedded copy only as a fallback if this file cannot be fetched."
   },
   "deals": [
@@ -116,32 +116,6 @@
       "shift": ""
     },
     {
-      "dest": "Stockholm",
-      "sub": "Sweden",
-      "region": "Europe",
-      "type": "flight",
-      "price": "$461",
-      "priceNum": 461,
-      "priceSub": "roundtrip · CAD",
-      "route": [
-        "YYZ",
-        "KEF",
-        "ARN"
-      ],
-      "routeNote": "Icelandair · 1 stop in Reykjavík",
-      "nonstop": false,
-      "dates": "Jan–Apr 2027",
-      "found": "Nov 19, 2026",
-      "foundSort": 20261119,
-      "status": "Older — check first",
-      "statusCls": "older",
-      "why": "Scandinavia for $461 roundtrip, still listed as available in the source update. One stop in Reykjavík each way.",
-      "source": "https://yyzdeals.com/toronto-to-switzerland-sweden-norway-460-to-575-roundtrip",
-      "lat": 59.33257,
-      "lng": 18.06683,
-      "shift": ""
-    },
-    {
       "dest": "Lisbon",
       "sub": "Portugal",
       "region": "Europe",
@@ -189,31 +163,6 @@
       "source": "https://yyzdeals.com/toronto-to-montego-bay-jamaica-483-roundtrip",
       "lat": 18.49736,
       "lng": -77.91629,
-      "shift": ""
-    },
-    {
-      "dest": "Manta",
-      "sub": "Ecuador",
-      "region": "South America",
-      "type": "flight",
-      "price": "$589–655",
-      "priceNum": 589,
-      "priceSub": "roundtrip · CAD",
-      "route": [
-        "YYZ",
-        "MEC"
-      ],
-      "routeNote": "COPA · 1 stop in Panama",
-      "nonstop": false,
-      "dates": "Feb–May 2027",
-      "found": "Nov 30, 2026",
-      "foundSort": 20261130,
-      "status": "Check dates",
-      "statusCls": "",
-      "why": "40–50% cheaper than the typical best price to Manta. The update found a couple of March/April dates at $589; various April dates were $655.",
-      "source": "https://yyzdeals.com/toronto-to-manta-ecuador-595-roundtrip",
-      "lat": -0.98109,
-      "lng": -80.69669,
       "shift": ""
     },
     {
@@ -378,33 +327,6 @@
       "lat": 20.49978,
       "lng": -86.95449,
       "shift": ""
-    },
-    {
-      "dest": "Nassau",
-      "sub": "Bahamas",
-      "region": "Caribbean",
-      "type": "flight",
-      "heat": 3,
-      "price": "$454",
-      "priceNum": 454,
-      "priceSub": "roundtrip · CAD",
-      "route": [
-        "YYZ",
-        "NAS"
-      ],
-      "routeNote": "Porter / Air Transat · nonstop · about 3.5 hours",
-      "nonstop": true,
-      "dates": "Dec 5–12, 2026 · Feb & Apr too",
-      "found": "Nov 25, 2026",
-      "foundSort": 20261125,
-      "status": "Feb & Apr dates nearly as low",
-      "statusCls": "fresh",
-      "why": "🔥🔥 Rare steal: $595 below typical for a 3.5-hour nonstop, and the source calls it one of the sharpest Caribbean prices in recent memory. The Dec 5–12 example is basically now, but February and April dates were nearly as low — that's the plannable version.",
-      "source": "https://www.outboundyyz.com/p/miami-from-402-11-more-deals-from-yyz",
-      "sourceName": "Outbound YYZ",
-      "lat": 25.0791,
-      "lng": -77.3417,
-      "shift": "shift-l"
     }
   ],
   "heat": [
@@ -444,25 +366,6 @@
       ],
       "note": "Lisbon is built on steep hills with slippery cobbles — comfy shoes matter, and a carrier beats a stroller in Alfama."
     },
-    "Stockholm": {
-      "vibe": "A capital spread across islands — waterfront promenades, colourful Gamla Stan lanes and design shops everywhere. Crisp air, cinnamon buns, fika breaks.",
-      "food": [
-        "Kanelbulle — the cinnamon bun, ideally with coffee at fika time",
-        "Swedish meatballs — with lingonberries and pickles, the real version",
-        "Smörgåsbord and pickled herring — for the brave, at a classic hall"
-      ],
-      "fun": [
-        "Gamla Stan — the old town's alleys, palace and Nobel Prize Museum",
-        "Vasa Museum — a 17th-century warship raised almost intact",
-        "Archipelago ferry — hop to a nearby island for a few hours"
-      ],
-      "kids": [
-        "Junibacken — Pippi Longstocking's storybook world by the water",
-        "Skansen open-air museum — old Swedish houses and Nordic animals",
-        "ABBA Museum — singalong booths, fun even for small dancers"
-      ],
-      "note": "Winter days are short and cold; pack layers and plan museum time. Card payments are accepted almost everywhere — cash is rarely needed."
-    },
     "Cardiff": {
       "vibe": "A friendly, walkable Welsh capital — a castle in the middle of town, Victorian arcades, rugby energy and a regenerated bay waterfront.",
       "food": [
@@ -500,25 +403,6 @@
         "Dunn's River Falls day trip — climbable falls near Ocho Rios"
       ],
       "note": "The $343 fare is base-only; with a carry-on it's $483, and Flair can drop routes — have a backup plan and travel insurance."
-    },
-    "Manta": {
-      "vibe": "A working Pacific port city in Ecuador — fishing boats, wide beaches and some of the freshest seafood on the coast. Less polished, more real.",
-      "food": [
-        "Ceviche — shrimp or fish cured in lime, with popcorn and plantain chips",
-        "Encebollado — tuna soup that's Ecuador's beloved hangover cure",
-        "Bolón de verde — fried plantain balls with cheese or pork"
-      ],
-      "fun": [
-        "Playa Murciélago — the main city beach and boardwalk",
-        "Montecristi day trip — birthplace of the real Panama hat",
-        "Machalilla National Park — Los Frailes beach, one of Ecuador's prettiest"
-      ],
-      "kids": [
-        "Beach time at Santa Marianita — calmer water, kite-surfing to watch",
-        "Whale watching (Jun–Sep) — humpbacks off the coast",
-        "Malecón boardwalk — evening stroll, snacks and sea breeze"
-      ],
-      "note": "Spanish helps a lot here, and the city is a base more than a resort — plan day trips along the coast. Check current travel advisories for Ecuador before booking."
     },
     "Shanghai": {
       "vibe": "China's futuristic showcase — a neon skyline across from colonial-era Bund buildings, soup dumplings at midnight and neighbourhoods that change every few blocks.",
@@ -634,25 +518,6 @@
       ],
       "note": "Confirm what's included in the $2,085 (drinks, gratuities, transfers and excursions are usually extra) and check the flight times to Tampa before booking."
     },
-    "Nassau": {
-      "vibe": "The Bahamas' capital on New Providence — turquoise water and white sand a short hop from downtown's colonial streets, with Paradise Island's mega-resorts across the bridge. English-speaking and only about 3.5 hours from Toronto.",
-      "food": [
-        "Conch everything — salad, cracked conch and fritters at the Arawak Cay Fish Fry",
-        "Peas 'n' rice and Bahamian macaroni — the classic sides with fried fish or chicken",
-        "Guava duff — steamed guava pastry with rum butter sauce for dessert"
-      ],
-      "fun": [
-        "Cable Beach and Junkanoo Beach — the resort strip's sand, or the walkable beach by downtown",
-        "Queen's Staircase and Fort Fincastle — limestone steps and harbour views in the middle of town",
-        "Paradise Island — Atlantis's aquariums and water park, or a boat day to nearby cays"
-      ],
-      "kids": [
-        "Atlantis Aquaventure — slides, lazy river and The Dig aquarium (day passes book up)",
-        "Ardastra Gardens — marching flamingos and a small, manageable wildlife centre",
-        "Calm, shallow water at Cable Beach and Junkanoo Beach — easy first swims"
-      ],
-      "note": "The $454 example was Dec 5–12, 2026; the source says February and April dates were nearly as low, so check those first. Nassau is pricey once you land — resort food and taxis add up — and traffic drives on the left."
-    },
     "Cancun": {
       "vibe": "White-sand beaches, turquoise water and a buzzing hotel zone — plus Maya ruins and cenotes a short day trip away. Easy, warm, built for a winter escape.",
       "food": [
@@ -718,12 +583,6 @@
       "food": "Pastéis de nata, still warm",
       "fun": "Belém Tower on the river"
     },
-    "Stockholm": {
-      "slug": "stockholm",
-      "hero": "Gamla Stan from the water",
-      "food": "Kanelbulle and coffee — fika",
-      "fun": "The Vasa warship, raised intact"
-    },
     "Cardiff": {
       "slug": "cardiff",
       "hero": "Cardiff Castle keep",
@@ -735,12 +594,6 @@
       "hero": "Jamaica's turquoise coast",
       "food": "Jerk chicken off the grill",
       "fun": "Seven Mile Beach, Negril"
-    },
-    "Manta": {
-      "slug": "manta",
-      "hero": "Manta's Pacific beachfront",
-      "food": "Shrimp ceviche with plantain chips",
-      "fun": "Los Frailes beach, Machalilla"
     },
     "Shanghai": {
       "slug": "shanghai",
@@ -777,12 +630,6 @@
       "hero": "Western Caribbean beach day",
       "food": "Fish tacos and ceviche ashore",
       "fun": "Stingrays in Grand Cayman"
-    },
-    "Nassau": {
-      "slug": "nassau",
-      "hero": "Cable Beach, Nassau",
-      "food": "Conch fritters with dipping sauce",
-      "fun": "Queen's Staircase, Nassau"
     }
   },
   "spots": {
@@ -834,56 +681,6 @@
         38.71216,
         -9.13048,
         "Alfama rooftops and the river below, best at sunset as tram 28 rattles past."
-      ]
-    ],
-    "Stockholm": [
-      [
-        "Royal Palace & Gamla Stan",
-        "sight",
-        "Gamla Stan",
-        59.32682,
-        18.07172,
-        "Colourful old-town lanes around the palace — start here and wander."
-      ],
-      [
-        "Vasa Museum",
-        "sight",
-        "Djurgården",
-        59.32802,
-        18.0914,
-        "A 17th-century warship raised almost intact. Genuinely jaw-dropping up close."
-      ],
-      [
-        "Junibacken",
-        "kids",
-        "Djurgården",
-        59.32962,
-        18.08989,
-        "Pippi Longstocking's storybook world by the water, made for small kids."
-      ],
-      [
-        "Skansen",
-        "kids",
-        "Djurgården",
-        59.32632,
-        18.10586,
-        "Open-air museum of old Swedish houses, plus Nordic animals to spot."
-      ],
-      [
-        "ABBA The Museum",
-        "kids",
-        "Djurgården",
-        59.3251,
-        18.09679,
-        "Singalong booths and costumes — fun even for very small dancers."
-      ],
-      [
-        "Vete-Katten",
-        "food",
-        "Norrmalm",
-        59.33235,
-        18.06248,
-        "A classic fika stop: cinnamon bun and coffee, the Swedish way."
       ]
     ],
     "Cardiff": [
@@ -984,56 +781,6 @@
         18.25435,
         -78.36329,
         "Cliff divers and sunset over the West End cliffs."
-      ]
-    ],
-    "Manta": [
-      [
-        "Playa Murciélago",
-        "beach",
-        "Manta",
-        -0.94047,
-        -80.73069,
-        "The main city beach and boardwalk — sunset strolls and snacks by the sea."
-      ],
-      [
-        "Mercado de Mariscos",
-        "food",
-        "Playita Mía",
-        -0.95039,
-        -80.70894,
-        "The seafood market by the beach: shrimp ceviche with plantain chips."
-      ],
-      [
-        "Manta fishing port",
-        "sight",
-        "Manta",
-        -0.93196,
-        -80.72087,
-        "A working Pacific port — fishing boats, fresh catch and real coastal Ecuador."
-      ],
-      [
-        "Montecristi",
-        "sight",
-        "Montecristi",
-        -1.04904,
-        -80.65995,
-        "Birthplace of the real Panama hat — watch them being woven by hand."
-      ],
-      [
-        "Santa Marianita",
-        "beach",
-        "Santa Marianita",
-        -0.98317,
-        -80.83338,
-        "Calmer water west of town, with kite-surfers to watch from the sand."
-      ],
-      [
-        "Los Frailes Beach",
-        "beach",
-        "Machalilla",
-        -1.49504,
-        -80.79369,
-        "One of Ecuador's prettiest beaches, inside Machalilla National Park."
       ]
     ],
     "Shanghai": [
@@ -1336,56 +1083,6 @@
         "The port town: conch fritters and fresh catch before you re-board."
       ]
     ],
-    "Nassau": [
-      [
-        "Cable Beach",
-        "beach",
-        "Cable Beach",
-        25.07797,
-        -77.37439,
-        "The resort strip's long white-sand beach west of downtown — calm, clear water and the classic Nassau postcard."
-      ],
-      [
-        "Junkanoo Beach",
-        "beach",
-        "Downtown Nassau",
-        25.07948,
-        -77.34803,
-        "The walkable beach near the cruise port and downtown — an easy first swim, with food and drink stalls behind the sand."
-      ],
-      [
-        "Queen's Staircase",
-        "sight",
-        "Downtown Nassau",
-        25.0731,
-        -77.3377,
-        "66 limestone steps carved by enslaved people in the 1790s, climbing through a shady rock gorge toward Fort Fincastle."
-      ],
-      [
-        "Arawak Cay Fish Fry",
-        "food",
-        "Arawak Cay",
-        25.07982,
-        -77.35822,
-        "A row of local seafood shacks — conch salad, cracked conch and fritters. Go at lunch when it's busy."
-      ],
-      [
-        "Atlantis Paradise Island",
-        "kids",
-        "Paradise Island",
-        25.08375,
-        -77.32128,
-        "The mega-resort across the bridge: Aquaventure water park, aquariums and beaches. Day passes sell out — book ahead."
-      ],
-      [
-        "Ardastra Gardens",
-        "kids",
-        "West Nassau",
-        25.07568,
-        -77.36176,
-        "A small wildlife centre famous for its marching flamingos — an easy hour with little kids."
-      ]
-    ],
     "Cancun": [
       [
         "Playa Pescador",
@@ -1510,58 +1207,6 @@
   ],
   "yyzT1Note": "Terminal 1 splits into sealed domestic, international and U.S. zones, so only the lounges above are in play for this departure.",
   "flightInfo": {
-    "stockholm-461": {
-      "airports": [
-        [
-          "ARN",
-          "Stockholm Arlanda (ARN)",
-          "Arlanda · north of the city",
-          59.64267,
-          17.93745,
-          "About 35 km north of central Stockholm in a straight line — by far the farthest pin on this map. This is where you land; the lounges below are for flying home."
-        ]
-      ],
-      "out": {
-        "head": "Leaving Toronto · YYZ Terminal 3",
-        "sub": "Icelandair to Reykjavík, then Stockholm",
-        "lounges": [
-          [
-            "Plaza Premium Lounge — near Gate C32",
-            "International departures. Priority Pass / DragonPass / paid entry."
-          ],
-          [
-            "Air France–KLM Crown Lounge — near Gate C33",
-            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
-          ]
-        ],
-        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
-      },
-      "back": {
-        "head": "Coming home · Stockholm ARN, Terminal 5",
-        "sub": "Icelandair to Reykjavík, then YYZ — Schengen side",
-        "lounges": [
-          [
-            "Pearl Lounge (Terminal 5)",
-            "Near Gate 1 / Pier E, Schengen side. Priority Pass / LoungeKey / DragonPass / paid entry."
-          ],
-          [
-            "SAS Lounge (Terminal 5)",
-            "Near Gate E1. SAS and SkyTeam business class and status; Icelandair lists it for Saga Gold and Saga Premium passengers."
-          ],
-          [
-            "American Express Lounge by Pontus Frithiof",
-            "Terminal 5, between Piers E and F. Amex Platinum / Centurion cardholders."
-          ]
-        ],
-        "note": "Arlanda's lounges sit on the Schengen side, which suits your Reykjavík flight — no passport control between the lounge and the gate."
-      },
-      "sources": [
-        [
-          "Arlanda lounges",
-          "https://finnoytravel.com/en/lounges/guide-to-stockholm-arlanda-lounges/"
-        ]
-      ]
-    },
     "lisbon-551": {
       "airports": [
         [
@@ -1651,50 +1296,6 @@
         [
           "Montego Bay lounge",
           "https://www.airportsdata.net/airport-MBJ-services/"
-        ]
-      ]
-    },
-    "manta-589": {
-      "airports": [
-        [
-          "MEC",
-          "Manta Airport (MEC)",
-          "Eloy Alfaro · northeast Manta",
-          -0.9532,
-          -80.68399,
-          "About 3.5 km northeast of central Manta in a straight line, near the port side of town. This is where you land; the lounge below is for flying home."
-        ]
-      ],
-      "out": {
-        "head": "Leaving Toronto · YYZ Terminal 1",
-        "sub": "COPA to Panama, then Manta",
-        "lounges": [
-          [
-            "Air Canada Maple Leaf Lounge (International)",
-            "Level 3, Node F, by the E gates. Star Alliance business class, Star Alliance Gold, or eligible Aeroplan cards — not Priority Pass."
-          ],
-          [
-            "Plaza Premium, Gate E77 — closed right now",
-            "Terminal 1's international Plaza Premium is closed in this snapshot, so the E-gate area has no Priority Pass or paid-entry lounge. Pearson points people to the T1 domestic Plaza Premium near Gate D20 instead: enter through domestic security, then allow about 15 minutes to walk to the E gates — decide before security, because you can't go back."
-          ]
-        ],
-        "note": "Terminal 1 splits into sealed domestic, international and U.S. zones, so only the lounges above are in play for this departure."
-      },
-      "back": {
-        "head": "Coming home · Manta MEC",
-        "sub": "COPA to Panama, then YYZ",
-        "lounges": [
-          [
-            "Salas VIP Manta by Layover Stay",
-            "Airside after security, with an international section. Priority Pass / LoungeKey / DragonPass or paid entry."
-          ]
-        ],
-        "note": "This small lounge keeps split, flight-timed hours — mostly mornings — so check whether it's even open around your departure before planning on it."
-      },
-      "sources": [
-        [
-          "Manta lounge",
-          "https://www.airportsdata.net/airport-MEC-services/"
         ]
       ]
     },
@@ -1799,50 +1400,6 @@
         [
           "Tokyo lounges",
           "https://www.tokyo-airports.com/tokyo-airport-lounges/"
-        ]
-      ]
-    },
-    "nassau-454": {
-      "airports": [
-        [
-          "NAS",
-          "Nassau Airport (NAS)",
-          "Lynden Pindling Intl · west of Nassau",
-          25.0502,
-          -77.46598,
-          "About 13 km west of downtown Nassau and 10 km west of Cable Beach in a straight line. This is where you land; the lounge below is for flying home."
-        ]
-      ],
-      "out": {
-        "head": "Leaving Toronto · YYZ Terminal 3",
-        "sub": "Porter / Air Transat nonstop to Nassau",
-        "lounges": [
-          [
-            "Plaza Premium Lounge — near Gate C32",
-            "International departures. Priority Pass / DragonPass / paid entry."
-          ],
-          [
-            "Air France–KLM Crown Lounge — near Gate C33",
-            "International departures. SkyTeam business class and status, or Priority Pass / DragonPass when space allows."
-          ]
-        ],
-        "note": "Both are past security in Terminal 3's international (C-gate) area. The domestic and U.S. lounges elsewhere in T3 aren't reachable for this flight."
-      },
-      "back": {
-        "head": "Coming home · Nassau NAS, International & Domestic Departures",
-        "sub": "Porter / Air Transat nonstop to YYZ",
-        "lounges": [
-          [
-            "The Lignum Club at LPIA",
-            "Airside on the 2nd floor of the International & Domestic Departures Terminal, between the escalators and the food court. Priority Pass / LoungeKey / Diners Club, partner premium cabins, or paid entry; open daily 10:00 a.m.–9:30 p.m., 3-hour maximum stay."
-          ]
-        ],
-        "note": "Nassau splits departures by destination: the U.S. Departures terminal has its own lounge behind U.S. preclearance, and it isn't reachable on a flight to Toronto. The Lignum Club above is the one for Canada-bound flights — smart casual, no shorts or swimwear."
-      },
-      "sources": [
-        [
-          "Nassau lounges",
-          "https://www.airportsdata.net/airport-NAS-services/"
         ]
       ]
     },
@@ -2092,22 +1649,6 @@
         1100
       ]
     ],
-    "Stockholm": [
-      [
-        "Gamla Stan & downtown",
-        "Downtown",
-        59.33,
-        18.068,
-        1600
-      ],
-      [
-        "Djurgården museums",
-        "Djurgården",
-        59.328,
-        18.097,
-        1700
-      ]
-    ],
     "Cardiff": [
       [
         "City centre",
@@ -2138,22 +1679,6 @@
         18.3,
         -78.34,
         3200
-      ]
-    ],
-    "Manta": [
-      [
-        "Malecón & downtown",
-        "Downtown",
-        -0.945,
-        -80.722,
-        2200
-      ],
-      [
-        "Santa Marianita beach",
-        "Santa Marianita",
-        -0.9832,
-        -80.8334,
-        2000
       ]
     ],
     "Shanghai": [
@@ -2246,29 +1771,6 @@
         20.215,
         -87.433,
         2500
-      ]
-    ],
-    "Nassau": [
-      [
-        "Downtown & Junkanoo Beach",
-        "Downtown",
-        25.0785,
-        -77.343,
-        1300
-      ],
-      [
-        "Cable Beach resorts",
-        "Cable Beach",
-        25.078,
-        -77.374,
-        1600
-      ],
-      [
-        "Paradise Island",
-        "Paradise Island",
-        25.083,
-        -77.322,
-        1400
       ]
     ]
   },
