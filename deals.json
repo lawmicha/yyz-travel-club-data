@@ -2,11 +2,38 @@
   "version": 1,
   "meta": {
     "lastChecked": "Dec 12, 2026",
-    "siteUpdated": "Dec 12, 2026 at 6:05 a.m. EST",
-    "siteUpdatedShort": "6:05 a.m. EST",
+    "siteUpdated": "Dec 12, 2026 at 9:40 a.m. EST",
+    "siteUpdatedShort": "9:40 a.m. EST",
     "source": "Extracted from the embedded snapshot in index.html, Dec 11, 2026. deals.json is now the live source of truth for deals; index.html keeps an embedded copy only as a fallback if this file cannot be fetched."
   },
   "deals": [
+    {
+      "dest": "Providenciales",
+      "sub": "Turks & Caicos",
+      "region": "Caribbean",
+      "type": "flight",
+      "heat": 1,
+      "price": "$423",
+      "priceNum": 423,
+      "priceSub": "roundtrip · CAD",
+      "route": [
+        "YYZ",
+        "PLS"
+      ],
+      "routeNote": "BermudAir · nonstop",
+      "nonstop": true,
+      "dates": "Jan 9–16, 2027",
+      "found": "Dec 12, 2026",
+      "foundSort": 20261212,
+      "status": "Verified Dec 12 — $423 on Kiwi",
+      "statusCls": "fresh",
+      "why": "👍 Decent: $423 roundtrip nonstop to Turks & Caicos in January, about 31% below the route's ~$617 normal price. Flytrippers listed it at $394 but Kiwi showed $423 on the Jan 9–16 dates when checked Dec 12 — still the cheapest nonstop way to Grace Bay. BermudAir is a small carrier, so check bags and change terms before booking.",
+      "source": "https://flytrippers.com/deals/cheap-flights-toronto-to-providenciales-turks-and-caicos-islands/",
+      "sourceName": "Flytrippers",
+      "lat": 21.79914,
+      "lng": -72.1726,
+      "shift": ""
+    },
     {
       "dest": "Cardiff",
       "sub": "Wales, United Kingdom",
@@ -574,6 +601,25 @@
         "Calm water at Grand Case or Orient Bay for paddling"
       ],
       "note": "January–February is peak season. Maho Beach jet blast is powerful — stay behind the fence and hold small children close."
+    },
+    "Providenciales": {
+      "vibe": "Powder-white Grace Bay, impossibly turquoise water and some of the calmest snorkelling in the Caribbean — a small, quiet island built for doing very little, very well.",
+      "food": [
+        "Conch fritters and cracked conch — the island's signature, best at beach shacks",
+        "Fresh-caught snapper and lobster grilled dockside",
+        "Thursday fish fry — local food stalls and live music at Bight Park"
+      ],
+      "fun": [
+        "Grace Bay Beach — white sand and calm, shallow water",
+        "Snorkel Smith's Reef — coral and turtles right off the beach",
+        "Chalk Sound — a turquoise lagoon to kayak or paddleboard"
+      ],
+      "kids": [
+        "Grace Bay — shallow, calm water and soft sand, easy for little swimmers",
+        "Snorkelling at Coral Gardens — reef fish in waist-deep water",
+        "A glass-bottom boat trip — reef and turtles without getting wet"
+      ],
+      "note": "BermudAir is a small carrier — confirm bags and change terms before booking. January is peak season, so book stays early."
     }
   },
   "photos": {
@@ -1151,6 +1197,32 @@
         18.07438,
         -63.07819,
         "The French capital: market mornings, bakeries and a fort on the hill."
+      ]
+    ],
+    "Providenciales": [
+      [
+        "Grace Bay Beach",
+        "beach",
+        "Grace Bay",
+        21.79914,
+        -72.1726,
+        "Powder-white sand and calm, shallow turquoise water — the island's headline beach."
+      ],
+      [
+        "Smith's Reef",
+        "nature",
+        "Turtle Cove",
+        21.78646,
+        -72.22918,
+        "Coral and sea turtles right off the beach — the island's best shore snorkelling."
+      ],
+      [
+        "Chalk Sound",
+        "sight",
+        "Southwest Provo",
+        21.7702,
+        -72.316,
+        "A shallow turquoise lagoon, best explored by kayak or paddleboard."
       ]
     ]
   },
